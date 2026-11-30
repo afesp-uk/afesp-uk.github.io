@@ -337,17 +337,6 @@
   body: |
     A junior engineering role building, deploying and supporting AI agents and LLM-based workflows for the Earth Sciences department's research, analysis and science communication. You need a bachelor's or master's degree in computer science, AI or software engineering and solid Python skills. This is an AI engineering role rather than climate research.
 
-- title: Workflow Management Software Engineer (RE2)
-  organisation: Barcelona Supercomputing Center (BSC), Earth Sciences Department, Spain
-  advertised: 2026-09-15
-  advertised_label: Open now
-  closes: 31 December 2026
-  closes_on: 2026-12-31
-  details: Full-time (35h/week) · Open-ended contract · Starts as soon as possible · Barcelona · Ref 354_26_ES_EMW_RE2
-  url: https://www.bsc.es/join-us/job-opportunities/35426esemwre2
-  body: |
-    Coordinate the development, testing and documentation of the Autosubmit workflow engine and support end-to-end weather and climate modelling workflows on European HPC systems. You need a bachelor's degree in computer science or a related field and strong Python 3 skills.
-
 - title: "PhD studentship: using next-generation ocean observations and machine learning to transform mixed layer depth predictions"
   organisation: University of Exeter, with Plymouth Marine Laboratory (NERC GW4+ Doctoral Training Partnership)
   advertised: 2026-11-17
@@ -385,15 +374,6 @@
   url: https://dil.uchicago.edu/opportunities/senior-atmospheric-scientist-human-centered-weather-forecasts/?occurrence_id=0
   body: |
     Join the Human-Centered Weather Forecast Initiative, which brings together climate scientists, AI experts and economists to build and evaluate forecasts tailored to what people need to know, such as giving farmers advance notice of the start of the rainy season, and works with governments in low- and middle-income countries to deliver them. A PhD is preferred.
-
-- title: Postdoctoral Scholar – atmospheric convection, tropical weather and climate (mentor Da Yang)
-  organisation: Stanford University, Department of Geophysics (Convection & Climate Group), USA
-  advertised: 2026-08-21
-  closes: Open until filled (review began 15 September 2026)
-  details: From $79,056 per year (Stanford postdoc minimum, FY27) · One year, renewable for up to two more · Flexible start, October 2026 to autumn 2027 · Stanford, California
-  url: https://postdocs.stanford.edu/prospective/opportunities/open-postdoctoral-position-faculty-mentor-da-yang
-  body: |
-    Research on atmospheric convection, tropical weather systems and climate in Prof. Da Yang's group, including convective organisation, the buoyancy effects of water vapour and atmospheric rivers, using numerical simulations and observational analysis. Apply with a cover letter, CV and three references; experience with high-performance computing and large datasets is preferred.
 
 - title: Assistant Professor in Climate Science (tenure stream)
   organisation: Colgate University, Department of Geography, USA

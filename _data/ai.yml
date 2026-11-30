@@ -29,15 +29,6 @@ events:
     summary: The AFESP programme's 2025 conference.
     afesp: true
 
-  - title: Workshop on software strategies for sustainable physical modelling
-    organiser: ECMWF
-    kind: Workshop
-    start: 2026-11-23
-    end: 2026-11-27
-    location: venue to be confirmed
-    summary: Shared code, automated testing and open-source practice for Earth system models, including how to integrate machine learning components.
-    url: https://www.ecmwf.int/en/about/media-centre/news/2025/ecmwf-2026-events-programme
-
   - title: AGU26 Annual Meeting
     organiser: American Geophysical Union
     kind: Conference
@@ -115,14 +106,6 @@ events:
     location: Vienna, Austria and online
     summary: Europe's largest geoscience meeting, with sessions on machine learning and AI across the atmospheric, ocean, hydrology and Earth system science programmes.
     url: https://meetingorganizer.copernicus.org/EGU27/sessionprogramme/5218
-
-  - title: "Panel: Towards Coupled AI Climate Models"
-    organiser: ECMWF
-    kind: Seminar
-    start: 2026-11-27
-    location: Online
-    summary: Claire Monteleoni (INRIA), Niklas Boers (PIK and TU Munich), Nina Raoult (ECMWF) and William Gregory (UCL) discuss where AI-based coupled climate modelling stands and the challenges ahead. Free; register by 26 November.
-    url: https://events.ecmwf.int/event/587/
 
   - title: WeatherGenerator Community Hackathon
     organiser: ECMWF and the WeatherGenerator project

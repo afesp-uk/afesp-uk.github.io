@@ -167,6 +167,23 @@ events:
     summary: A one-day, in-person workshop with keynotes, oral presentations and a poster session on AI for climate, from Earth observation and multimodal modelling to mitigation, adaptation and sustainable AI. Registration has not opened yet.
     url: https://climateainordics.com/events/2027-nordic-workshop
 
+  - title: "NeurIPS 2026 Workshop: Tackling Climate Change with Machine Learning"
+    organiser: Climate Change AI
+    kind: Workshop
+    start: 2026-12-11
+    location: Sydney, Australia, and live-streamed
+    summary: Climate Change AI's annual workshop at NeurIPS on machine learning for climate change mitigation, adaptation and climate science, held in person in Sydney and live-streamed for remote viewers.
+    url: https://www.climatechange.ai/events/neurips2026
+
+  - title: 7th natESM Community Workshop
+    organiser: natESM (National Earth System Modelling Strategy, Germany)
+    kind: Workshop
+    start: 2027-02-17
+    end: 2027-02-18
+    location: Leipziger KUBUS, UFZ, Leipzig, Germany
+    summary: Germany's Earth system modelling community workshop, including ICON-XPP model development and a talk on AI in weather and climate modelling by Peter Düben (ECMWF) with an interactive discussion. On site only.
+    url: https://www.nat-esm.de/services/workshops-and-trainings/events/ws7_2027
+
 news:
   - date: 2026-11-23
     title: AIM for Scale and partners expand AI weather forecasting training to strengthen national weather services for farmers

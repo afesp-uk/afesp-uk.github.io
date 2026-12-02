@@ -106,16 +106,6 @@
   body: |
     Develop forecasts of dangerous heat stress using AI, statistical and physics-based weather models, build decision-oriented forecast metrics, evaluate forecast skill, and work with meteorological agencies in several countries on real-time predictions for tropical populations. You need a master's degree (PhD preferred) and at least three years' relevant experience, including work in low- and middle-income countries. [Apply here](https://devinnovlab.wufoo.com/forms/research-scientist-heat-forecasting-india/).
 
-- title: Research Scientist (RealESM)
-  organisation: University of Reading, National Centre for Atmospheric Science (NCAS) and Department of Meteorology
-  advertised: 2026-10-28
-  closes: 30 November 2026, 23:59
-  closes_on: 2026-11-30
-  details: £37,369–£46,970 per annum (Grade 6) · Full-time · Fixed-term, up to 3.5 years · Interviews 8 December 2026 · Reading · Ref SRF54613
-  url: https://jobs.reading.ac.uk/ce1169li_webrecruitment/wrd/run/etrec179gf.open?WVID=9493791XsD&LANG=USA&VACANCY_ID=049368YFMi
-  body: |
-    Join a team improving how climate and extreme events over Europe are represented in models, and how those extremes may change in the coming decades. You'll study the weather conditions leading up to high-impact extremes, assess the atmospheric drivers of precipitation and air-quality extremes, and test how far conclusions depend on model resolution and complexity. You'll also help develop climate storylines with partners and stakeholders and use them to pick high-impact events for large ensemble simulations. Also advertised on [jobs.ac.uk](https://www.jobs.ac.uk/job/DTL341/research-scientist-realesm).
-
 - title: Richard Foster Flint Postdoctoral Fellowship
   organisation: Yale University, Department of Earth & Planetary Sciences, USA
   advertised: 2026-11-02
@@ -214,16 +204,6 @@
   body: |
     CliMA is hiring postdocs to help build an Earth system model that learns from satellite and ground observations, high-resolution simulations and experimental data. Research areas include cloud microphysics, aerosols and cloud–aerosol interactions, and data assimilation and machine learning for climate models.
 
-- title: Postdoctoral Research Scientist in Probabilistic Storylines of Climate Extremes
-  organisation: University of Reading, Department of Meteorology
-  advertised: 2026-11-09
-  closes: 30 November 2026
-  closes_on: 2026-11-30
-  details: £37,369–£46,970 per annum (Grade 6) · Reading
-  url: https://jobs.reading.ac.uk/ce1169li_webrecruitment/wrd/run/etrec179gf.open?wvid=9493791XsD
-  body: |
-    A postdoctoral research post in the Department of Meteorology on probabilistic storylines of climate extremes. See the advert for the full description and how to apply.
-
 - title: Doctoral student in Environmental Science with a focus on environmental geochemistry
   organisation: Linnaeus University, Department of Biology and Environmental Science, Sweden
   advertised: 2026-11-04
@@ -233,26 +213,6 @@
   url: https://lnu.se/en/meet-linnaeus-university/work-with-us/vacancies-page/?rmpage=job&rmjob=9343&rmlang=UK
   body: |
     Study how meltwater from Greenland's glaciers carries iron, manganese, phosphorus and carbon through northern Greenland's fjords and coastal seas, and how this affects ecosystems and carbon storage. You'll work with samples from the GEOEO North of Greenland 2024 expedition and take part in shipboard work and laboratory analyses. This is mainly geochemistry, with a climate-change context.
-
-- title: PhD Position in Physics of the Earth (f/m/d), part-time 75%
-  organisation: Karlsruhe Institute of Technology (KIT), Geophysical Institute and Black Forest Observatory, Germany
-  advertised: 2026-11-04
-  closes: 30 November 2026
-  closes_on: 2026-11-30
-  details: TV-L E13 (75%) · Karlsruhe
-  url: https://jobs.pse.kit.edu/en/jobs/170984/phd-position-in-physics-of-the-earth-fmd-part-time-75
-  body: |
-    Study how atmospheric pressure deforms the Earth's crust. You'll run a large network of about 90 barometers, build physics-based models of atmosphere–crust coupling with Python time-series analysis, and use them to improve high-precision deformation measurements. This is mainly geophysics. You need a master's degree in geophysics, physics or a related field.
-
-- title: Postdoc in climate modelling of volcanic eruptions and epidemics
-  organisation: Lund University, Department of Earth and Environmental Sciences, Sweden
-  advertised: 2026-11-09
-  closes: 1 December 2026
-  closes_on: 2026-12-01
-  details: Full-time · Fixed-term, 2 years · Starts as soon as possible, by 1 May 2027 · Lund
-  url: https://lu.varbi.com/en/what:job/jobID:983398/
-  body: |
-    Study how the AD 536/540 volcanic eruptions cooled the climate and whether that helped trigger the Plague of Justinian. You'll build a single-column climate model testbed, run volcanic forcing simulations, and compile palaeoclimate data to constrain them. The work is in Fortran 90 on Linux.
 
 - title: PostDoctoral Researcher / Research Engineer for Climate Services – Decadal predictions (RE2/R2)
   organisation: Barcelona Supercomputing Center (BSC), Earth Sciences Department, Spain

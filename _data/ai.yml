@@ -184,6 +184,23 @@ events:
     summary: Germany's Earth system modelling community workshop, including ICON-XPP model development and a talk on AI in weather and climate modelling by Peter Düben (ECMWF) with an interactive discussion. On site only.
     url: https://www.nat-esm.de/services/workshops-and-trainings/events/ws7_2027
 
+  - title: "GEWEX ML4LM webinar: Key challenges and new scientific studies for improving our understanding of the land-atmosphere system"
+    organiser: GEWEX
+    kind: Seminar
+    start: 2026-12-10
+    location: Online (15:30 UTC)
+    summary: Part of the GEWEX 2026 Machine Learning for Land Modelling (ML4LM) webinar series.
+    url: https://www.gewex.org/event/2026-ml4lm-webinar-series-key-challenges-and-new-scientific-studies-for-improving-our-understanding-of-the-l-a-system/
+
+  - title: Machine Learning pilot project all-hands meeting
+    organiser: ECMWF
+    kind: Workshop
+    start: 2027-03-01
+    end: 2027-03-03
+    location: See event page
+    summary: An ECMWF meeting of its machine learning pilot project; participation may be limited to project members.
+    url: https://events.ecmwf.int/event/591/
+
 news:
   - date: 2026-11-23
     title: AIM for Scale and partners expand AI weather forecasting training to strengthen national weather services for farmers

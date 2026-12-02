@@ -559,6 +559,8 @@ nav_order: 6
   Understanding and reducing systematic errors in physics-based and machine-learning-based models across timescales: diagnosing and attributing errors, scale interactions and resolution, parameterisation deficiencies, coupled feedbacks, predictability, and uncertainty and ensembles, including AI/ML-assisted attribution and AI versus physics-based model intercomparison. The call for abstracts has closed.
 - [**7th natESM Community Workshop (17-18 Feb, 2027; Leipziger KUBUS, UFZ, Leipzig, Germany):**](https://www.nat-esm.de/services/workshops-and-trainings/events/ws7_2027)<br>
   The community workshop of Germany's national Earth System Modelling Strategy: recent sprint developments and working group contributions, ICON-XPP (the first natESM model configuration) presented by Wolfgang Müller (MPI-M), a talk on AI in weather and climate modelling by Peter Düben (ECMWF) with an interactive discussion, a World Café on contributing to ICON development, and 25-minute consultations with natESM research software engineers. On site only; register through the form on the event page.
+- [**ECMWF Machine Learning pilot project all-hands meeting (1-3 Mar, 2027):**](https://events.ecmwf.int/event/591/)<br>
+  An ECMWF meeting of its machine learning pilot project; participation may be limited to project members, so check the event page.
 - [**RMetS: ParaChute: Improving Convection and Turbulence in High-Resolution Weather Models (3 Mar, 2027):**](https://www.rmets.org/event/parachute-improving-convection-and-turbulence-high-resolution-weather-models-2027)<br>
   Royal Meteorological Society national meeting.
 - [**Statistics and AI for weather and climate science (9-11 Mar, 2027; Heidelberg Academy of Sciences and Humanities, Germany):**](https://zhongwei-zhang.github.io/Workshop_Heidelberg_2027/)<br>
@@ -567,8 +569,14 @@ nav_order: 6
   A CLIVAR-listed workshop; see the event page for the programme and registration.
 - [**3rd Nordic Workshop on AI for Climate (22 Apr, 2027; Oslo, Norway):**](https://climateainordics.com/events/2027-nordic-workshop)<br>
   A one-day, in-person Climate AI Nordics workshop with keynotes, oral presentations and a poster session (with optional short poster talks), followed by a social dinner. Topics span Earth observation, computer vision, NLP, geometric machine learning, multimodal modelling, AI for climate mitigation and adaptation, and sustainable AI; work in progress is welcome. Registration has not opened yet.
+- [**Km-Scale Hackathon 2027 (7-11 Jun, 2027; many locations worldwide):**](https://km-scale.github.io/hk27-planning/)<br>
+  A WCRP-listed global hackathon, run in parallel at hubs around the world, for hands-on analysis of kilometre-scale weather and climate simulations.
+- [**EPESC-EXPECT-LEADER Science Meeting: Towards Understanding, Explaining and Predicting Large-Scale Climate Circulation Changes and Extremes (14-18 Jun, 2027; Oxford, UK):**](https://www.wcrp-esmo.org/activities/epesc-expect-leader-workshop-2027)<br>
+  A joint WCRP science meeting on understanding, explaining and predicting changes in the large-scale atmospheric circulation and in extremes.
 - [**RMetS: 12th UK National Climate Dynamics Workshop (22-23 Jun, 2027):**](https://www.rmets.org/event/12th-uk-national-climate-dynamics-workshop)<br>
   Royal Meteorological Society workshop.
+- [**Workshop on Tuning and Calibration of Earth System Models (15-19 Nov, 2027; Offenbach, Germany):**](https://www.wcrp-esmo.org/activities/workshop-on-tuning-and-calibration-of-earth-system-models)<br>
+  A WCRP Earth System Modelling and Observations (ESMO) workshop on methods for tuning and calibrating Earth system models.
 
 ## Upcoming talks and seminars
 
@@ -578,12 +586,20 @@ nav_order: 6
   Miguel Costa (Technical University of Denmark) presents a reinforcement learning framework, with a graph neural network policy embedded in a city-scale climate, flood, transport and impact model, that decides where and when to deploy adaptation measures; in a Copenhagen pluvial flooding case study it cut costs by about 25%. A RISE and Climate AI Nordics seminar, in person at RISE Gothenburg or on Zoom; registration required.
 - [**RMetS: Can Tree-ring Hydroclimate Reconstructions Characterise Extreme Drought in East Anglia? (7 Dec, 2026):**](https://www.rmets.org/event/can-tree-ring-hydroclimate-reconstructions-characterise-extreme-drought-east-anglia)<br>
   Royal Meteorological Society, East Anglia Local Centre.
+- [**GEWEX ML4LM webinar: Key challenges and new scientific studies for improving our understanding of the land-atmosphere system (10 Dec, 2026, 15:30 UTC; online):**](https://www.gewex.org/event/2026-ml4lm-webinar-series-key-challenges-and-new-scientific-studies-for-improving-our-understanding-of-the-l-a-system/)<br>
+  Part of the GEWEX 2026 Machine Learning for Land Modelling (ML4LM) webinar series.
 - [**RMetS: Art and the Atmosphere: How the Impressionists captured the modifications of clouds (15 Dec, 2026):**](https://www.rmets.org/event/art-and-atmosphere-how-impressionists-captured-modifications-clouds)<br>
   Royal Meteorological Society, Scottish Local Centre.
 - [**CLIVAR PROS4SORP webinar: Kristen Krumhardt (17 Dec, 2026; online):**](https://www.clivar.org/events/pros4sorp-dr-kristen-krumhardt)<br>
   An online CLIVAR Southern Ocean webinar.
+- [**RMetS: Yorkshire Local Centre Monthly Meet-up (6 Jan, 2027):**](https://www.rmets.org/event/yorkshire-local-centre-monthly-meet-12)<br>
+  Royal Meteorological Society, Yorkshire Local Centre.
+- [**RMetS: How Good is the Shipping Forecast and How Extreme is Extreme? (12 Jan, 2027):**](https://www.rmets.org/event/how-good-shipping-forecast-and-how-extreme-extreme)<br>
+  Royal Meteorological Society, South West Local Centre.
 - [**RMetS: Probability Forecasts and Will People Understand? (28 Jan, 2027):**](https://www.rmets.org/event/probability-forecasts-and-will-people-understand)<br>
   Royal Meteorological Society, West Midlands Local Centre.
+- [**RMetS: Yorkshire Local Centre Monthly Meet-up (3 Feb, 2027):**](https://www.rmets.org/event/yorkshire-local-centre-monthly-meet-13)<br>
+  Royal Meteorological Society, Yorkshire Local Centre.
 - [**RMetS: Data-driven climate modelling: Opportunities and challenges (4 Feb, 2027):**](https://www.rmets.org/event/data-driven-climate-modelling-opportunities-and-challenges)<br>
   Royal Meteorological Society, West Midlands Local Centre.
 - [**RMetS: Weather and Sailing 2027 (6 Feb, 2027):**](https://www.rmets.org/event/weather-and-sailing-2027)<br>

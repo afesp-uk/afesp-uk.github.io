@@ -545,8 +545,6 @@ nav_order: 6
 
 ## Upcoming workshops
 
-- [**Celebrating 70 years of Fortran (1 Dec, 2026; Science and Industry Museum, Manchester, and online):**](https://fortran-index.github.io/fortran-index/page/fortran_birthday.html)<br>
-  A Fortran 70th birthday workshop organised by the Institute of Computing for Climate Science (ICCS), timed to coincide with Computing Insights UK (CIUK) on 2-4 December. Morning community meetings, then an afternoon workshop looking at Fortran's past, present and future: a keynote from Damian Rouson (Lawrence Berkeley National Laboratory), sponsor and lightning talks (early- and mid-career speakers especially encouraged), and a breakout discussion on the next 70 years. The day ends with a drinks reception and poster session, including a demonstration of the Baby computer. Free to attend in person or on Zoom; registration closes 16 November 2026.
 - [**NeurIPS 2026 Workshop: Tackling Climate Change with Machine Learning (11 Dec, 2026; Sydney, Australia, and live-streamed):**](https://www.climatechange.ai/events/neurips2026)<br>
   Climate Change AI's annual workshop at NeurIPS 2026, on machine learning for climate change mitigation, adaptation and climate science. Held in person in Sydney and live-streamed for remote viewers; submissions have closed.
 - [**2026 International Workshop on Interbasin Interaction, its Impacts on Predictability, and Related Climate Phenomena (15-16 Dec, 2026; Yokohama, Japan):**](https://www.jamstec.go.jp/j/pr-event/tbi2026/)<br>
@@ -574,8 +572,6 @@ nav_order: 6
 
 ## Upcoming talks and seminars
 
-- [**RMetS: Diverse Voices: Operational Meteorology (1 Dec, 2026):**](https://www.rmets.org/event/diverse-voices-operational-meteorology)<br>
-  Royal Meteorological Society event.
 - [**RMetS: Yorkshire Local Centre Monthly Meet-up (2 Dec, 2026):**](https://www.rmets.org/event/yorkshire-local-centre-monthly-meet-11)<br>
   Royal Meteorological Society, Yorkshire Local Centre.
 - [**Learning Machines seminar: Reinforcement learning for climate-resilient urban transport (3 Dec, 2026, 15:00 CET; Gothenburg and online):**](https://climateainordics.com/events/2026-11-02-2026-12-03-reinforcement-learning-for-climate-resilient-urban-transport)<br>

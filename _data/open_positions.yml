@@ -475,3 +475,63 @@
   url: https://emploi.cnrs.fr/Offres/CDD/UMR3589-GILBEL-002/Default.aspx
   body: |
     Build a hierarchy of cloud convection models, from simple physical models to more realistic ones, to understand how tropical convection organises itself.
+
+- title: Postdoc in Atmospheric Science ("Seeing the Unseen" project)
+  organisation: University of Bath, UK
+  advertised: 2026-11-24
+  closes: 7 December 2026
+  closes_on: 2026-12-07
+  details: 16 months, fixed-term, full-time · £39,560–£46,970 · Bath · Reference SB14116
+  url: https://www.bath.ac.uk/jobs/rss/click.aspx?ref=SB14116
+  body: |
+    Research on atmospheric gravity waves and their effects on the atmosphere, weather and climate, including whether they can give advance warning of tropical cyclone intensification.
+
+- title: Project Researcher and Postdoctoral Researcher in AI Weather Prediction
+  organisation: Japan Agency for Marine-Earth Science and Technology (JAMSTEC), Japan
+  advertised: 2026-11-30
+  closes: 13 December 2026 (may be extended)
+  closes_on: 2026-12-13
+  details: Yokohama Institute for Earth Sciences · First contract 1 April 2027 – 31 March 2028, renewable (to 2032 for Project Researcher, 2030 for Postdoc)
+  url: https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126111894&ln=1
+  body: |
+    Develop AI-based weather prediction models to help optimise weather interventions, such as cloud seeding, aimed at reducing heavy-rainfall damage, including an AI decision-support system and AI agents for prediction, evaluation of intervention effects and scenario analysis.
+
+- title: Postdoc in Greenhouse Gas Fluxes of the Amazon–Cerrado Transition
+  organisation: Max Planck Institute for Biogeochemistry (MPI-BGC), Germany
+  advertised: 2026-12-01
+  closes: 20 December 2026
+  closes_on: 2026-12-20
+  details: 2 years · Start from February/March 2027 · Jena · TVöD Bund pay scale
+  url: https://www.mpg.de/27118631/postdoc-greenhouse-gas-fluxes-of-the-amazon-cerrado-transition-from-atmospheric-and-ecosystem-observation
+  body: |
+    Quantify CO2, CH4 and N2O fluxes in the Amazon–Cerrado transition zone by combining airborne, tower and ecosystem observations with atmospheric transport modelling.
+
+- title: User Services Specialist (VN26-084)
+  organisation: European Centre for Medium-Range Weather Forecasts (ECMWF)
+  advertised: 2026-11-16
+  closes: 20 December 2026
+  closes_on: 2026-12-20
+  details: Reading, UK or Bonn, Germany · Grade A2 · 4-year contract from January 2027
+  url: https://jobs.ecmwf.int/Job/JobDetail?JobId=10448
+  body: |
+    Join the User Solutions Team in the Forecasts and Services Department, supporting users of ECMWF data services, troubleshooting technical problems, and helping build tools, documentation and AI-assisted support. Requires an advanced science-related degree or equivalent experience, user-support experience, and skills with GRIB, NetCDF or ARCO data in Python or C/C++ on Linux.
+
+- title: Climate Application Scientist (VN26-089)
+  organisation: European Centre for Medium-Range Weather Forecasts (ECMWF)
+  advertised: 2026-11-27
+  closes: 3 January 2027
+  closes_on: 2027-01-03
+  details: Reading, UK or Bonn, Germany · Grade A2 · Fixed term, about 1.5 years (to 30 September 2028)
+  url: https://jobs.ecmwf.int/Job/JobDetail?JobId=10451
+  body: |
+    Help build climate information, tools and policy-relevant scenarios for the Copernicus Climate Change Service, including risk tools for insurance and finance, while critically testing AI and machine-learning methods and working with partners and users to make the results reliable and usable.
+
+- title: Postdoctoral Researcher, Atmospheric Science (extratropical cyclone forecasting)
+  organisation: University of Helsinki, Institute for Atmospheric and Earth System Research (INAR), Finland
+  advertised: 2026-12-02
+  closes: 6 January 2027
+  closes_on: 2027-01-06
+  details: 1 year, renewable · Start January/February 2027 · Helsinki
+  url: https://jobs.helsinki.fi/job/Helsinki-Postdoctoral-Researcher%2C-Atmoshperic-Science/1379066657/
+  body: |
+    In the dynamic meteorology group, develop an ensemble-based forecast tool that shows the strength of extratropical cyclones, plus diagnostic tools for cyclone impacts, as part of the R2O STORMS project.

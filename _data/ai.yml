@@ -151,14 +151,6 @@ events:
     summary: A Royal Meteorological Society masterclass on ensemble forecasting, from chaos theory to AI-based ensembles.
     url: https://www.rmets.org/event/masterclass-ensemble-forecasting-chaos-ai
 
-  - title: "Learning Machines seminar: Reinforcement learning for climate-resilient urban transport"
-    organiser: RISE and Climate AI Nordics
-    kind: Seminar
-    start: 2026-12-03
-    location: RISE Gothenburg, Sweden, and online (Zoom)
-    summary: Miguel Costa (DTU) on a reinforcement learning framework with a graph neural network policy that decides where and when to deploy flood adaptation measures, cutting costs by about 25% in a Copenhagen case study. Registration required.
-    url: https://climateainordics.com/events/2026-11-02-2026-12-03-reinforcement-learning-for-climate-resilient-urban-transport
-
   - title: 3rd Nordic Workshop on AI for Climate
     organiser: Climate AI Nordics
     kind: Workshop

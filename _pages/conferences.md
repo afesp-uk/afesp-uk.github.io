@@ -580,10 +580,6 @@ nav_order: 6
 
 ## Upcoming talks and seminars
 
-- [**RMetS: Yorkshire Local Centre Monthly Meet-up (2 Dec, 2026):**](https://www.rmets.org/event/yorkshire-local-centre-monthly-meet-11)<br>
-  Royal Meteorological Society, Yorkshire Local Centre.
-- [**Learning Machines seminar: Reinforcement learning for climate-resilient urban transport (3 Dec, 2026, 15:00 CET; Gothenburg and online):**](https://climateainordics.com/events/2026-11-02-2026-12-03-reinforcement-learning-for-climate-resilient-urban-transport)<br>
-  Miguel Costa (Technical University of Denmark) presents a reinforcement learning framework, with a graph neural network policy embedded in a city-scale climate, flood, transport and impact model, that decides where and when to deploy adaptation measures; in a Copenhagen pluvial flooding case study it cut costs by about 25%. A RISE and Climate AI Nordics seminar, in person at RISE Gothenburg or on Zoom; registration required.
 - [**RMetS: Can Tree-ring Hydroclimate Reconstructions Characterise Extreme Drought in East Anglia? (7 Dec, 2026):**](https://www.rmets.org/event/can-tree-ring-hydroclimate-reconstructions-characterise-extreme-drought-east-anglia)<br>
   Royal Meteorological Society, East Anglia Local Centre.
 - [**GEWEX ML4LM webinar: Key challenges and new scientific studies for improving our understanding of the land-atmosphere system (10 Dec, 2026, 15:30 UTC; online):**](https://www.gewex.org/event/2026-ml4lm-webinar-series-key-challenges-and-new-scientific-studies-for-improving-our-understanding-of-the-l-a-system/)<br>

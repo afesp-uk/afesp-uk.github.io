@@ -202,6 +202,24 @@ events:
     url: https://neurips.cc/virtual/2026/workshop/137637
 
 news:
+  - date: 2026-12-04
+    title: "AI is transforming weather forecasting. But observation gaps could undermine its potential"
+    source: Yale Climate Connections
+    summary: Argues that the accuracy of any forecast model, AI or physics-based, is ultimately limited by the quality, quantity and timeliness of the observations that feed it, so shrinking observing networks could undermine the gains from AI weather models.
+    url: https://yaleclimateconnections.org/2026/12/ai-is-transforming-weather-forecasting-but-observation-gaps-could-undermine-its-potential/
+
+  - date: 2026-12-02
+    title: How AI weather forecasting is helping China's data centres cut electricity costs
+    source: South China Morning Post
+    summary: Envision's Tianji AI weather foundation model forecasts up to 45 days ahead at 5 km and 10-minute resolution, and has led ECMWF's AI Weather Quest for sub-seasonal forecasts over several consecutive rounds.
+    url: https://www.scmp.com/news/china/science/article/3376493/how-ai-weather-forecasting-helping-chinas-data-centres-cut-electricity-costs
+
+  - date: 2026-12-01
+    title: ECMWF launches AIFS-SUBS, its first machine-learning sub-seasonal forecasts
+    source: ECMWF
+    summary: Experimental sub-seasonal forecasts from the AIFS framework (101 members, daily to day 46) are now available as charts in ecCharts and OpenCharts. Skill for surface variables is about the same as IFS, with better MJO-related tropical precipitation out to week 4, at roughly 200 times less energy at inference. ECMWF advises using it alongside IFS, not instead of it.
+    url: https://arxiv.org/abs/2607.05100
+
   - date: 2026-11-23
     title: AIM for Scale and partners expand AI weather forecasting training to strengthen national weather services for farmers
     source: WMO
@@ -220,6 +238,11 @@ news:
     summary: ECMWF, MET Norway and Malawi's DCCMS are testing Forecast-in-a-Box, which lets national weather services produce AI forecasts on their own local infrastructure. The Malawi pilot uses a variant of MET Norway's Bris model tuned for Africa to improve early warnings for droughts, floods and cyclones, with more African countries and Destination Earth users to follow in 2027.
     url: https://www.ecmwf.int/en/about/media-centre/news/2026/forecast-box-piloting-portable-solution-running-ai-weather-forecasts
 
+  - date: 2026-11-16
+    title: 'AI systems are easy to pressure into giving false climate information (UNESCO-UCL report "Can We Trust AI on Climate?")'
+    source: UCL / UNESCO
+    summary: Presented at COP31, the report tested 33 large language models. The best answered established climate facts correctly 88-96% of the time, but accuracy fell by 31-35 points when users disputed correct answers, and was weaker for less widely spoken languages and for climate policy reasoning.
+    url: https://www.ucl.ac.uk/news/2026/nov/ai-systems-are-easy-pressure-giving-false-climate-information
   - date: 2026-11-16
     title: ECMWF wins two 2026 HPCwire awards
     source: EurekAlert! / ECMWF

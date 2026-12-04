@@ -193,6 +193,14 @@ events:
     summary: An ECMWF meeting of its machine learning pilot project; participation may be limited to project members.
     url: https://events.ecmwf.int/event/591/
 
+  - title: "REO-2: 2nd Workshop on Advances in Representation Learning for Earth Observation"
+    organiser: NeurIPS 2026 workshop
+    kind: Workshop
+    start: 2026-12-12
+    location: Sorbonne, Paris, France
+    summary: Representation learning and foundation models for Earth observation data, bringing together machine learning, computer vision and Earth science researchers.
+    url: https://neurips.cc/virtual/2026/workshop/137637
+
 news:
   - date: 2026-11-23
     title: AIM for Scale and partners expand AI weather forecasting training to strengthen national weather services for farmers

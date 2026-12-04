@@ -547,6 +547,8 @@ nav_order: 6
 
 - [**NeurIPS 2026 Workshop: Tackling Climate Change with Machine Learning (11 Dec, 2026; Sydney, Australia, and live-streamed):**](https://www.climatechange.ai/events/neurips2026)<br>
   Climate Change AI's annual workshop at NeurIPS 2026, on machine learning for climate change mitigation, adaptation and climate science. Held in person in Sydney and live-streamed for remote viewers; submissions have closed.
+- [**REO-2: 2nd Workshop on Advances in Representation Learning for Earth Observation (12 Dec, 2026; Sorbonne, Paris, France):**](https://neurips.cc/virtual/2026/workshop/137637)<br>
+  A NeurIPS 2026 workshop on representation learning and foundation models for Earth observation data, bringing together machine learning, computer vision and Earth science researchers. Organised by Ioannis Pitsiorlas, Georgios Tzokas, George Arvanitakis and Marios Kountouris.
 - [**2026 International Workshop on Interbasin Interaction, its Impacts on Predictability, and Related Climate Phenomena (15-16 Dec, 2026; Yokohama, Japan):**](https://www.jamstec.go.jp/j/pr-event/tbi2026/)<br>
   A JAMSTEC workshop, listed by CLIVAR, on interactions between ocean basins and their effects on climate predictability and related phenomena.
 - [**CLIVAR CMIP7 Hackathon (6-8 Jan, 2027; Boulder, Taipei and Tokyo, in person):**](https://ncar.github.io/CMIP7_hackathon_2027/#about)<br>
@@ -617,6 +619,8 @@ nav_order: 6
 
 ## Upcoming training courses
 
+- [**WMO Weather Radar Calibration Training Workshop (7-11 Dec, 2026; online):**](https://wmo.int/ar/node/39231)<br>
+  A remote WMO training course on weather radar calibration, monitoring and maintenance.
 - [**ECMWF training course: Data Assimilation & Machine Learning (11-15 Jan, 2027; ECMWF, Reading):**](https://events.ecmwf.int/event/578/)<br>
   Five-day in-person course. Applications closed on 27 September 2026.
 - [**EUMETSAT/ECMWF NWP-SAF training course: Satellite Data Assimilation (18-22 Jan, 2027; ECMWF, Reading):**](https://events.ecmwf.int/event/577/)<br>

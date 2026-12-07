@@ -145,45 +145,6 @@
   body: |
     Develop calibrations for foraminifera-based palaeoproxies so they can be applied across glacial and interglacial timescales. Supervised by Dr Nicola Allison (St Andrews) and Dr Clare Bird (Stirling). This is mainly geochemistry, with a palaeoclimate application.
 
-- title: PhD in AI-enabled prediction of pollen season magnitude for next-generation forecasting
-  organisation: University of Birmingham (CENTA doctoral training partnership)
-  advertised: 2026-10-19
-  closes: 6 January 2027, 23:59 GMT
-  closes_on: 2027-01-06
-  details: Fully funded, UKRI stipend (£21,805 in 2026/27) plus fees and £8,000 research budget · 3.5 years · Ref CENTA 2027-B12
-  url: https://admissions.bham.ac.uk/course-finder-landing-page/?code=LES068
-  body: |
-    Use the Met Office's UK pollen reanalysis (2000–2025) to build interpretable machine-learning models that predict how severe the pollen season will be months ahead, and help improve the Met Office NAME pollen forecast. Apply for the PhD in Geography (CENTA) 2027 entry, with the CENTA studentship application form and a CV.
-
-- title: Assistant / Associate / Full Professor (Open Rank) – Climate Systems Engineering
-  organisation: University of Chicago, Climate Systems Engineering initiative (CSEi), USA
-  advertised: 2026-10-21
-  closes: Open until filled; review begins 30 November 2026
-  details: "9-month base salary: Assistant $120,000–$150,000 · Associate $130,000–$165,000 · Professor $155,000–$210,000 · Chicago, IL"
-  url: https://apply.interfolio.com/195850
-  body: |
-    Tenure-track and tenured faculty to lead research in climate systems engineering, including carbon removal, sunlight reflection and interventions to slow glacial ice loss. Applicants from any relevant discipline are welcome. Apply for the [Assistant Professor post](https://apply.interfolio.com/195850) or the [Associate Professor / Professor post](https://apply.interfolio.com/195886).
-
-- title: CICOES Postdoctoral Scholar Program 2027 (2 positions)
-  organisation: University of Washington, Cooperative Institute for Climate, Ocean, and Ecosystem Studies (CICOES), USA
-  advertised: 2026-10-19
-  closes: 4 January 2027, 11:59pm Pacific (letters by 8 January 2027)
-  closes_on: 2027-01-04
-  details: $6,819–$7,786 per month · 12 months, renewable for a second year · Starts around September 2027
-  url: https://apply.interfolio.com/194149
-  body: |
-    Two postdoctoral positions in climate, ocean and ecosystem research, including human dimensions and policy, working with a NOAA lab (AFSC, NWFSC or PMEL) and a mentoring team that includes an academic faculty member. You need a PhD by the start date and no more than three years of postdoctoral experience.
-
-- title: CIRES Visiting Fellowship for postdoctoral and sabbatical researchers
-  organisation: Cooperative Institute for Research in Environmental Sciences (CIRES), CU Boulder / NOAA, USA
-  advertised: 2026-10-19
-  closes: 21 December 2026 (letters by 8 January 2027)
-  closes_on: 2026-12-21
-  details: Postdoc $70,000 in year 1, rising in year 2, plus $8,000 research budget · 2-year postdoc or 3–12 month sabbatical · Boulder, CO
-  url: https://insidecires.colorado.edu/visitingfellow/
-  body: |
-    Two-year postdoctoral fellowships and shorter sabbatical fellowships at CU Boulder and NOAA laboratories in Boulder. Postdocs must have finished their PhD no more than four years before applying. Every application needs a sponsoring CIRES Fellow or Senior Research Scientist.
-
 - title: Postdoctoral Scholars in Climate Science and Modeling
   organisation: California Institute of Technology (Caltech), Climate Modeling Alliance (CliMA), USA
   advertised: 2026-11-05
@@ -193,16 +154,6 @@
   url: https://applications.caltech.edu/jobs/climatescience
   body: |
     CliMA is hiring postdocs to help build an Earth system model that learns from satellite and ground observations, high-resolution simulations and experimental data. Research areas include cloud microphysics, aerosols and cloud–aerosol interactions, and data assimilation and machine learning for climate models.
-
-- title: Doctoral student in Environmental Science with a focus on environmental geochemistry
-  organisation: Linnaeus University, Department of Biology and Environmental Science, Sweden
-  advertised: 2026-11-04
-  closes: 6 December 2026, 23:59 Swedish time
-  closes_on: 2026-12-06
-  details: PhD position · Full-time · Kalmar
-  url: https://lnu.se/en/meet-linnaeus-university/work-with-us/vacancies-page/?rmpage=job&rmjob=9343&rmlang=UK
-  body: |
-    Study how meltwater from Greenland's glaciers carries iron, manganese, phosphorus and carbon through northern Greenland's fjords and coastal seas, and how this affects ecosystems and carbon storage. You'll work with samples from the GEOEO North of Greenland 2024 expedition and take part in shipboard work and laboratory analyses. This is mainly geochemistry, with a climate-change context.
 
 - title: PostDoctoral Researcher / Research Engineer for Climate Services – Decadal predictions (RE2/R2)
   organisation: Barcelona Supercomputing Center (BSC), Earth Sciences Department, Spain
@@ -327,16 +278,6 @@
   body: |
     A senior scientist for the Numerical Weather Prediction and Data Assimilation group, researching a topic the candidate proposes, such as new observation types, improved assimilation schemes or ensemble-based observation diagnostics, alongside teaching on the BSc and MSc programmes, contributing to project proposals and supporting group members.
 
-- title: Postdoc in Earth System Dynamics
-  organisation: Kiel University, Department of Geography (Global Environmental Change and Impacts), Germany
-  advertised: 2026-11-17
-  closes: 4 December 2026
-  closes_on: 2026-12-04
-  details: 3 years, extendable · Kiel
-  url: https://jobs.uni-kiel.de/jobposting/f918fe2e13232fabb2954ecff443da2bbdabe5560
-  body: |
-    Research on land–atmosphere interactions, extreme hydroclimatic events and water-related risks using the ICON Earth system model. The post is also designed to support the holder towards Habilitation or an equivalent academic qualification.
-
 - title: Fully funded PhD studentship with a Met Office CASE award in S2S prediction and AI
   organisation: University of Hertfordshire, with the Met Office, UK
   advertised: 2026-11-20
@@ -400,16 +341,6 @@
   url: https://www.egu.eu/jobs/8788/statistician-human-centered-weather-forecasts/
   body: |
     Alongside the atmospheric scientist roles above, the Development Innovation Lab's Human-Centered Weather Forecasts initiative is recruiting statisticians, senior statisticians and (senior) data scientists. In India, statisticians build blended weather models, evaluate the accuracy and impact of AI-based forecasts and design randomised and quasi-experimental studies of forecast dissemination. In Indonesia, senior data scientists build data pipelines, forecasting models and public benchmarking and validation systems. Further roles: [Senior Statistician (India)](https://www.egu.eu/jobs/8785/senior-statistician-human-centered-weather-forecasts/), [Senior Data Scientist (India)](https://www.egu.eu/jobs/8784/senior-data-scientist-human-centered-weather-forecasts/), [(Senior) Data Scientist (Indonesia)](https://www.egu.eu/jobs/8786/senior-data-scientist-human-centered-weather/). No closing dates are given.
-
-- title: Early Career Postdoctoral Researcher – AI Expert – Weather and Climate Modelling (12855)
-  organisation: CMCC Foundation (Euro-Mediterranean Center on Climate Change), REMHI Division, Italy
-  advertised: 2026-11-18
-  closes: 4 December 2026
-  closes_on: 2026-12-04
-  details: 12-month contract · Caserta, Italy · EUR 28,000–32,000 gross a year
-  url: https://cmccfoundation.applytojob.com/apply/cdqbV1JOyp/12855-Early-Career-Postdoctoral-Researcher-AI-Expert-Weather-And-Climate-Modelling
-  body: |
-    Work on AI-based climate emulators and downscaling, with possible work on nowcasting. Aimed at recent PhD graduates with a basic knowledge of machine learning, Python, and meteorology or climate science.
 
 - title: Postdoc in Climate Modelling
   organisation: CNRS, Institut Pierre-Simon Laplace (IPSL), France

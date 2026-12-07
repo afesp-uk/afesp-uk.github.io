@@ -623,12 +623,16 @@ nav_order: 6
   A remote WMO training course on weather radar calibration, monitoring and maintenance.
 - [**ECMWF training course: Data Assimilation & Machine Learning (11-15 Jan, 2027; ECMWF, Reading):**](https://events.ecmwf.int/event/578/)<br>
   Five-day in-person course. Applications closed on 27 September 2026.
+- [**NCAS Introduction to Scientific Computing (12-29 Jan, 2027; online and NCAS Headquarters, University of Leeds):**](https://ncas.ac.uk/study-with-us/introduction-to-scientific-computing/)<br>
+  Workshops on the Linux shell and Python for environmental science research, taken as a package or as single modules: Introduction to the bash shell (online, 12-13 January), Introduction to Python programming (Leeds, 25-27 January), and Python for working with data plus Git/GitHub (Leeds, 27-29 January). Applications close 5 January 2027.
 - [**EUMETSAT/ECMWF NWP-SAF training course: Satellite Data Assimilation (18-22 Jan, 2027; ECMWF, Reading):**](https://events.ecmwf.int/event/577/)<br>
   Five-day in-person course sponsored by EUMETSAT. Applications closed on 27 September 2026.
 - [**Copernicus online course: Understanding climate data – from analysis of the past to future projections (18 Jan-8 Mar, 2027; online):**](https://climate.copernicus.eu/online-course-understanding-climate-data)<br>
   A self-paced online course from the Copernicus Climate Change Service (C3S) at ECMWF, created with Wageningen University & Research, about 18-20 hours over eight modules. It explains how C3S produces climate data and how to use observations, reanalyses, seasonal predictions and climate projections, including through the Climate Data Store. Aimed at people who use climate data in their work without a climate data science background. Registration is open now, through ECMWF's learning site.
 - [**ECMWF training course: Use and Interpretation of ECMWF Products (25-28 Jan, 2027; ECMWF, Reading):**](https://events.ecmwf.int/event/576/)<br>
   Four-day in-person course with required pre-course activities. Applications closed on 27 September 2026.
+- [**NCAS Introduction to Atmospheric Science (8-12 Feb, 2027):**](https://ncas.ac.uk/study-with-us/introduction-to-atmospheric-science/)<br>
+  A one-week course giving students and early-career researchers a broad overview of atmospheric science, as a foundation for more detailed study and fieldwork. Recommended for anyone attending STORM.
 - [**IHP School: Artificial Intelligence for Mathematicians and Theoretical Physicists (22-26 Feb, 2027; Institut Henri Poincaré, Paris, France):**](https://www.ihp.fr/en/events/ihp-school-artificial-intelligence-mathematicians-and-theoretical-physicists)<br>
   A one-week school of lectures and lab sessions for PhD students and early-career researchers in mathematics and theoretical physics who are not AI specialists. One day per topic: deep learning and neural networks, generative AI and LLMs, AI-assisted research and agent-based AI, formal methods, and the ethical, legal, environmental and industrial aspects and limitations of AI. Register through the event page.
 - [**RMetS Masterclass: Where Does the Rain Come From? Moisture Pathways in Extratropical Cyclones (24 Feb, 2027):**](https://www.rmets.org/event/masterclass-where-does-rain-come-moisture-pathways-extratropical-cyclones)<br>
@@ -641,7 +645,10 @@ nav_order: 6
   Royal Meteorological Society masterclass.
 - [**RMetS Masterclass: The Role of Aerosols in Capturing European Extremes (24 Mar, 2027):**](https://www.rmets.org/event/masterclass-role-aerosols-capturing-european-extremes)<br>
   Royal Meteorological Society masterclass.
-- [**NCAS Climate Modelling Summer School (5-17 Sep 2027, Cambridge, UK)**](https://ncas.ac.uk/study-with-us/climate-modelling-summer-school/)
+- [**NCAS Summer Training in Observation, Research and Modelling (STORM) (17-28 May, 2027; Blencathra Field Studies Council Centre, Cumbria, UK):**](https://ncas.ac.uk/study-with-us/summer-training-in-observation-research-and-modelling/)<br>
+  Two weeks of practical fieldwork training in the Lake District covering atmospheric instrumentation, fieldwork preparation, data analysis and numerical modelling, with an emphasis on linking observations and models. Formerly the Atmospheric Measurement and Modelling Summer School. Applications close 31 January 2027.
+- [**NCAS Climate Modelling Summer School (5-17 Sep, 2027; Cambridge, UK):**](https://ncas.ac.uk/study-with-us/climate-modelling-summer-school/)<br>
+  Twelve days of lectures and practical assignments on the fundamental principles of climate modelling, aimed at PhD students and early-career researchers: the mathematical and numerical foundations of climate models and how to design and run them. A fee applies. Applications close 4 June 2027.
 
 <div style="height: 2.5rem;"></div>
 

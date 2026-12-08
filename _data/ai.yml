@@ -208,6 +208,12 @@ news:
     summary: Argues that the accuracy of any forecast model, AI or physics-based, is ultimately limited by the quality, quantity and timeliness of the observations that feed it, so shrinking observing networks could undermine the gains from AI weather models.
     url: https://yaleclimateconnections.org/2026/12/ai-is-transforming-weather-forecasting-but-observation-gaps-could-undermine-its-potential/
 
+  - date: 2026-12-04
+    title: "Artificial intelligence for better weather, climate and water services: WMO's contribution and regional perspectives"
+    source: WMO
+    summary: WMO's Regional Office for Europe sets out how AI is changing weather, climate and water services, with regional initiatives, national applications and lessons for adopting AI responsibly across Region VI (Europe).
+    url: https://wmo.int/media/news/artificial-intelligence-better-weather-climate-and-water-services-wmos-contribution-and-regional
+
   - date: 2026-12-02
     title: How AI weather forecasting is helping China's data centres cut electricity costs
     source: South China Morning Post
@@ -267,12 +273,6 @@ news:
     summary: Anthropic's AI for Science programme, which gives free Claude credits to researchers on high-impact scientific projects, now works with 20 foundations, institutions and research groups worldwide, including Schmidt Sciences and the US National Science Foundation. Among them is LEAP at Columbia University, which combines machine learning and physics to improve Earth system and climate models.
     url: https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions
 
-  - date: 2026-09-03
-    title: Google DeepMind introduces WeatherNext 3
-    source: Google
-    summary: Google DeepMind and Google Research's newest global AI weather model learns directly from live geostationary satellite data, not only from supercomputer simulations, and produces hourly forecasts at up to 5 km resolution.
-    url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-weathernext-3/
-
   - date: 2026-10-16
     title: ECMWF introduces AIFS-COMPO, a new AI system for atmospheric composition forecasting
     source: ECMWF
@@ -291,32 +291,6 @@ news:
     summary: Duncan Watson-Parris and colleagues will use AI to improve climate models and guide new ocean observations, including adapted Argo floats, through the AI for Science Impact Challenge.
     url: https://today.ucsd.edu/story/uc-san-diego-awarded-2.35-million-from-google-to-advance-ai-driven-climate-modeling
 
-  - date: 2026-09-24
-    title: AI dominates the conversation at Climate Week NYC
-    source: MIT Technology Review
-    summary: AI, both as a climate tool and as a growing source of energy demand, was the main theme of this year's Climate Week in New York.
-    url: https://www.technologyreview.com/2026/09/24/1145048/ai-climate-week/
-
-  - date: 2026-08-11
-    title: Droughts unlikely to ease soon, AI models show
-    source: University of Reading
-    summary: AFESP PhD researcher Karan Ruparell, who builds AI river-flow forecasting models, comments on England's drought outlook.
-    url: https://www.reading.ac.uk/news/2026/Expert-Comment/Droughts-unlikely-to-ease-soon-AI-models-show-expert-comments
-    afesp: true
-
-  - date: 2026-07-08
-    title: AI can produce trustworthy, physically realistic weather forecasts
-    source: Met Office
-    summary: The Met Office and the Alan Turing Institute's FastNet model, trained with physical principles, now performs comparably to the Met Office Global Model and better captures extreme storms.
-    url: https://www.metoffice.gov.uk/about-us/news-and-media/media-centre/weather-and-climate-news/2026/new-research-shows-ai-can-produce-trustworthy-physically-realistic-weather-forecasts-
-
-  - date: 2026-05-12
-    title: ECMWF's AIFS v2 goes live
-    source: ECMWF
-    summary: The machine-learned AIFS Single and Ensemble move to version 2, adding a wave component and ECMWF's first data-driven snow cover forecasts.
-    url: https://www.ecmwf.int/en/about/media-centre/news/2026/ifs-cycle-50r1-aifsv2-live
-
-# links: the "Useful links" section of the AI page, shown in this order.
 links:
   - title: Responsible AI Risk Register
     url: https://jshng-glasgow.github.io/Responsible-AI-Risk-Register/

@@ -582,8 +582,6 @@ nav_order: 6
 
 ## Upcoming talks and seminars
 
-- [**RMetS: Can Tree-ring Hydroclimate Reconstructions Characterise Extreme Drought in East Anglia? (7 Dec, 2026):**](https://www.rmets.org/event/can-tree-ring-hydroclimate-reconstructions-characterise-extreme-drought-east-anglia)<br>
-  Royal Meteorological Society, East Anglia Local Centre.
 - [**GEWEX ML4LM webinar: Key challenges and new scientific studies for improving our understanding of the land-atmosphere system (10 Dec, 2026, 15:30 UTC; online):**](https://www.gewex.org/event/2026-ml4lm-webinar-series-key-challenges-and-new-scientific-studies-for-improving-our-understanding-of-the-l-a-system/)<br>
   Part of the GEWEX 2026 Machine Learning for Land Modelling (ML4LM) webinar series.
 - [**RMetS: Art and the Atmosphere: How the Impressionists captured the modifications of clouds (15 Dec, 2026):**](https://www.rmets.org/event/art-and-atmosphere-how-impressionists-captured-modifications-clouds)<br>

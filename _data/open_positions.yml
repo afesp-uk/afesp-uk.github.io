@@ -177,17 +177,6 @@
   body: |
     Evaluate the added value of km-scale global and regional climate projections from the Destination Earth Climate Digital Twin, using free-running projections and storylines, compare them with CORDEX and CMIP, and assess how model strengths and biases carry through to impact sectors. The role also includes stakeholder engagement such as hackathons. You need a PhD in climate or atmospheric sciences, meteorology or a related field.
 
-- title: PhD student for Climate Services Team (R1) – urban extreme heat
-  organisation: Barcelona Supercomputing Center (BSC), Earth Sciences Department, Spain
-  advertised: 2026-11-06
-  advertised_label: Open now
-  closes: 10 December 2026
-  closes_on: 2026-12-10
-  details: PhD position · Full-time · Barcelona · Ref 518_26_ES_CS_R1
-  url: https://www.bsc.es/join-us/job-opportunities/51826escsr1
-  body: |
-    Develop machine-learning methods to estimate extreme heat in cities under different scenarios, as part of the TerraDT project linked to Destination Earth. You'll combine citizen-science and weather-station data, build deep-learning downscaling models for urban grids, quantify uncertainty and apply them to DestinE climate data. You need a master's degree in physics, environmental sciences, mathematics, machine learning, computer science or a related field.
-
 - title: Research Engineer – Agentic AI support and Deployment (RE1)
   organisation: Barcelona Supercomputing Center (BSC), Earth Sciences Department, Spain
   advertised: 2026-11-06
@@ -208,16 +197,6 @@
   url: https://www.exeter.ac.uk/study/funding/award/?id=6082
   body: |
     Use next-generation ocean observations and machine learning to forecast the ocean's mixed layer hour by hour. The student will be registered at Exeter and based at Plymouth Marine Laboratory, which runs the Western Channel Observatory and its long-running ocean time series.
-
-- title: PhD position in atmospheric sciences (trace gas observations)
-  organisation: University of Groningen, Energy and Sustainability Research Institute Groningen (ESRIG), Netherlands
-  advertised: 2026-11-17
-  closes: 10 December 2026
-  closes_on: 2026-12-10
-  details: €3,204–€4,051 per month · Full-time · Groningen
-  url: https://werkenbij.rug.nl/vacature/phd-position-in-atmospheric-sciences-trace-gas-observations-2580/?lang=en
-  body: |
-    Analyse trace-gas observations from the upper troposphere and lower stratosphere, mainly from IAGOS-CARIBIC, a long-term project that flew scientific instruments on regular passenger flights for more than a decade. The project focuses on special events with unusual mixing ratios of long-lived greenhouse gases and other tracers: identifying and characterising them, and understanding their origin, the meteorological processes behind them, and their likelihood and impacts.
 
 - title: Postdoctoral Research Associate in Land–Atmosphere Interactions
   organisation: University of Reading, Department of Geography and Environmental Science
@@ -325,14 +304,6 @@
   url: https://www.egu.eu/jobs/8780/phd-seeing-extreme-winds-machine-learning-applied-to-video-to-better-estimate-site-specific-wind-hazard/
   body: |
     A PhD applying machine learning to short video clips (for example of trees moving in strong winds) to estimate local wind speeds during extreme events and produce better site-specific wind hazard estimates. It builds on Loughborough's "Seeing Extreme Winds" research with industry partners. See the advert for funding, eligibility and the closing date.
-
-- title: PhD Research Fellows in Climate Risk and Energy Systems (2 positions)
-  organisation: University of Oslo, Department of Technology Systems, Norway
-  advertised: 2026-11-10
-  details: Two PhD positions · Campus Kjeller, near Oslo
-  url: https://www.egu.eu/jobs/8778/phd-research-fellow-position-in-climate-risk-and-energy-systems-two-positions/
-  body: |
-    PhD research on how climate variability and change affect renewable (wind and solar) energy generation and heating and cooling demand, combining weather and climate ensembles with energy system modelling, optimisation and possibly machine learning. See the advert for salary, duration and the closing date.
 
 - title: Statistician and data scientist roles, Human-Centered Weather Forecasts
   organisation: Development Innovation Lab (University of Chicago), India and Indonesia
@@ -533,3 +504,43 @@
   url: https://euraxess.ec.europa.eu/jobs/424957
   body: |
     Teach meteorology, climatology and climate change at BSc, MSc and doctoral level while carrying out independent research on regional climate change and extremes, winning research funding, supervising students and submitting a habilitation thesis within five years.
+
+- title: Postdoc in data-driven nowcasting of severe thunderstorms
+  organisation: University of Bern, Institute of Geography, Switzerland
+  advertised: 2026-12-07
+  closes: 15 January 2027
+  closes_on: 2027-01-15
+  details: Postdoc · 1 March 2027 to December 2028 · Bern
+  url: https://opportunita.org/opportunities/postdoc-position-data-driven-nowcasting-of-severe-thunderstorms-unibe-2026/
+  body: |
+    A postdoctoral position on data-driven nowcasting of severe thunderstorms. Applicants need a PhD in atmospheric science, climate science, data science or statistics, with strong machine learning skills and experience with large atmospheric datasets on HPC systems. The contract runs from 1 March 2027 to December 2028; interviews are planned for February 2027.
+
+- title: "PhD Studentship: Machine Learning the Building Blocks of the Weather Forecast"
+  organisation: University of Exeter, Mathematics and Statistics (NERC GW4+ DTP), UK
+  advertised: 2026-11-12
+  closes: 7 January 2027
+  closes_on: 2027-01-07
+  details: PhD studentship · September 2027 entry · Exeter · Ref 6071
+  url: https://www.exeter.ac.uk/study/funding/award/?id=6071
+  body: |
+    A NERC GW4+ DTP PhD on machine learning weather models, led by Jemma Shipton (University of Exeter) with John Thuburn (Exeter) and Eike Mueller (University of Bath). For eligible students the studentship covers home tuition fees plus an annual tax-free stipend; open to UK, EU and international applicants.
+
+- title: "PhD CR2027_08: Deep learning for climate downscaling of extreme local weather hazards"
+  organisation: University of Reading, UK
+  advertised: 2026-12-08
+  advertised_label: Listed December 2026
+  closes: 12 January 2027
+  closes_on: 2027-01-12
+  details: Funded PhD studentship · Reading
+  url: https://www.findaphd.com/phds/?Keywords=climate+change
+  body: |
+    A PhD on using artificial intelligence and machine learning to downscale large volumes of climate model data efficiently, to assess extreme local weather hazards made worse by climate change. A background in climate science and AI is not required, but interest in both is essential. Search the listing for "CR2027_08" to find the advert.
+
+- title: Assistant Professor (Tenure-track) of Environmental Science
+  organisation: Central Michigan University, Department of Earth and Atmospheric Sciences, USA
+  advertised: 2026-12-06
+  closes: Open until filled
+  details: Tenure-track faculty · Mount Pleasant, Michigan · Starting August 2027
+  url: https://www.egu.eu/jobs/8882/
+  body: |
+    A tenure-track Assistant Professor post with expertise in an environmental science field such as hydrology and/or Earth surface processes. See the advert for the full description and how to apply.

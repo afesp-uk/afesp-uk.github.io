@@ -70,14 +70,6 @@
 
     **How to apply:** if you have one or more of these skills and would like to know more, please contact [Prof Sue Grimmond](/people/#sue-grimmond) at <a href="mailto:c.s.grimmond@reading.ac.uk">c.s.grimmond@reading.ac.uk</a>. Positions could be full-time or part-time and could be at a wide range of levels.
 
-- title: Scientific Software Engineer (Weather Warning Verification)
-  organisation: ETH Zurich, Center for Climate Systems Modeling (C2SM)
-  advertised: 2026-11-02
-  details: 80–100% · Fixed-term · Locarno, Switzerland
-  url: https://jobs.ethz.ch/job/view/JOPG_ethz_XdJx0SbSKtDGiVon7d
-  body: |
-    A scientific software engineering post on the verification of weather warnings.
-
 - title: Postdoctoral Research Associate / Fellow
   organisation: University of Exeter, Faculty of Environment, Science and Economy
   advertised: 2026-10-30
@@ -87,24 +79,6 @@
   url: https://careers.exeter.ac.uk/vacancies/1817/postdoctoral-research-associate--fellow.html
   body: |
     Develop an observation-based ocean forecasting system using machine learning, with the UK Met Office and Oshen. The work includes adding uncertainty quantification to a three-dimensional machine-learning forecasting pipeline and developing adaptive sampling algorithms that suggest where new ocean measurements would most improve forecasts.
-
-- title: Atmospheric Scientist, Human-Centered Weather Forecasts
-  organisation: Development Innovation Lab India (University of Chicago Trust), India
-  advertised: 2026-10-27
-  closes: Open until filled
-  details: Full-time, 1-year contract, renewable · Delhi, with travel to project sites across India
-  url: https://www.diluchicago.in/atmospherics-scientist
-  body: |
-    Help develop forecasts of high-impact weather such as extreme heat, heavy rain and monsoon onset in low- and middle-income countries, combining AI, statistical and physics-based models. You'll evaluate forecast skill for decision-makers, benchmark forecast systems against observations, work with meteorological agencies and build reproducible pipelines. You need a master's degree in a related field, at least three years' relevant experience, and strong Python and forecast-verification skills. [Apply here](https://diluchicagoindia.wufoo.com/forms/s1h5pp3j01yj3o2/).
-
-- title: Research Scientist – Heat Forecasting, Human-Centered Weather Forecasts
-  organisation: Development Innovation Lab, University of Chicago (India-based)
-  advertised: 2026-10-27
-  closes: Open until filled
-  details: ₹19.85–33.09 lakh per year · Full-time · India (employed through an in-country employer of record)
-  url: https://dil.uchicago.edu/opportunities/research-scientist-heat-forecasting/
-  body: |
-    Develop forecasts of dangerous heat stress using AI, statistical and physics-based weather models, build decision-oriented forecast metrics, evaluate forecast skill, and work with meteorological agencies in several countries on real-time predictions for tropical populations. You need a master's degree (PhD preferred) and at least three years' relevant experience, including work in low- and middle-income countries. [Apply here](https://devinnovlab.wufoo.com/forms/research-scientist-heat-forecasting-india/).
 
 - title: Richard Foster Flint Postdoctoral Fellowship
   organisation: Yale University, Department of Earth & Planetary Sciences, USA
@@ -126,15 +100,6 @@
   body: |
     A postdoctoral fellowship open across Earth and planetary science, for PhDs within the last three years or 2027 degree candidates. You'll need a cover letter, CV, a 2–3 page research statement, three reference letters and a faculty sponsor letter.
 
-- title: Postdoc – modelling organic carbon under climate change
-  organisation: CNRS, LISA (Laboratoire Interuniversitaire des Systèmes Atmosphériques), France
-  advertised: 2026-10-30
-  closes: Open until filled
-  details: From €37,500 per year · Fixed-term · Créteil, near Paris
-  url: https://emploi.cnrs.fr/Offres/CDD/UMR7583-ISALAM-007/Default.aspx
-  body: |
-    Test whether the reduced chemical mechanisms in the CHIMERE model correctly represent VOCs, radicals, ozone and nitrogen oxides under future climate conditions, comparing them in a box model against the detailed GECKO-A reference. France's 2022 summer heatwaves are used as an analogue for a future climate. Contacts: <a href="mailto:Marie.Camredon@lisa.ipsl.fr">Marie Camredon</a> and <a href="mailto:Matthias.Beekmann@lisa.ipsl.fr">Matthias Beekmann</a>.
-
 - title: "PhD studentship: foraminifera palaeoproxy calibrations for glacial–interglacial timescales"
   organisation: University of St Andrews and University of Stirling (NERC IAPETUS2)
   advertised: 2026-10-28
@@ -144,16 +109,6 @@
   url: https://iapetus.ac.uk/studentships/development-of-foraminifera-palaeoproxy-calibrations-for-application-over-glacial-interglacial-time-scales/
   body: |
     Develop calibrations for foraminifera-based palaeoproxies so they can be applied across glacial and interglacial timescales. Supervised by Dr Nicola Allison (St Andrews) and Dr Clare Bird (Stirling). This is mainly geochemistry, with a palaeoclimate application.
-
-- title: Postdoctoral Scholars in Climate Science and Modeling
-  organisation: California Institute of Technology (Caltech), Climate Modeling Alliance (CliMA), USA
-  advertised: 2026-11-05
-  advertised_label: Rolling recruitment
-  closes: Open until filled
-  details: Pasadena, California
-  url: https://applications.caltech.edu/jobs/climatescience
-  body: |
-    CliMA is hiring postdocs to help build an Earth system model that learns from satellite and ground observations, high-resolution simulations and experimental data. Research areas include cloud microphysics, aerosols and cloud–aerosol interactions, and data assimilation and machine learning for climate models.
 
 - title: PostDoctoral Researcher / Research Engineer for Climate Services – Decadal predictions (RE2/R2)
   organisation: Barcelona Supercomputing Center (BSC), Earth Sciences Department, Spain

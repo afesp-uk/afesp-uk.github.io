@@ -267,30 +267,6 @@ news:
     summary: The Met Office has signed a multi-year agreement with Google to assess its WeatherNext 3 AI model in experimental sandboxes, building on earlier tropical cyclone work and the FastNet model developed with The Alan Turing Institute. AI is presented as a complement to physics-based forecasting, with new techniques validated before operational use and meteorologists still interpreting the data and issuing warnings.
     url: https://www.metoffice.gov.uk/blog/2026/exploring-future-forecasting-how-the-met-office-is-supporting-ai-innovation
 
-  - date: 2026-10-28
-    title: AI for Science expands to foundations and research institutions
-    source: Anthropic
-    summary: Anthropic's AI for Science programme, which gives free Claude credits to researchers on high-impact scientific projects, now works with 20 foundations, institutions and research groups worldwide, including Schmidt Sciences and the US National Science Foundation. Among them is LEAP at Columbia University, which combines machine learning and physics to improve Earth system and climate models.
-    url: https://www.anthropic.com/news/ai-for-science-expands-foundations-research-institutions
-
-  - date: 2026-10-16
-    title: ECMWF introduces AIFS-COMPO, a new AI system for atmospheric composition forecasting
-    source: ECMWF
-    summary: An experimental AI model adapted from the AIFS to forecast global aerosols and reactive gases, with a 10-day range beyond the five-day outlook of the operational CAMS system. Initial tests show it matches or beats the operational IFS-COMPO on several key species at a much lower computational cost, though it still lacks features such as time-varying emissions.
-    url: https://www.ecmwf.int/en/about/media-centre/news/2026/aifs-compo-ai-atmospheric-composition-forecasting
-
-  - date: 2026-10-14
-    title: Machine learning improves weather forecasts two to six weeks ahead
-    source: MIT News
-    summary: Judah Cohen, Lester Mackey and colleagues built a Probabilistic Bias Correction model, a machine-learning layer on top of existing forecasting systems that improves subseasonal forecasts. Published in Nature.
-    url: https://news.mit.edu/2026/researchers-improve-weather-forecasts-looking-two-six-weeks-out-1014
-
-  - date: 2026-10-14
-    title: UC San Diego awarded $2.35 million from Google.org for AI-driven climate modelling
-    source: UC San Diego
-    summary: Duncan Watson-Parris and colleagues will use AI to improve climate models and guide new ocean observations, including adapted Argo floats, through the AI for Science Impact Challenge.
-    url: https://today.ucsd.edu/story/uc-san-diego-awarded-2.35-million-from-google-to-advance-ai-driven-climate-modeling
-
 links:
   - title: Responsible AI Risk Register
     url: https://jshng-glasgow.github.io/Responsible-AI-Risk-Register/

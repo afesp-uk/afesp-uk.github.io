@@ -479,3 +479,23 @@
   url: https://www.egu.eu/jobs/8882/
   body: |
     A tenure-track Assistant Professor post with expertise in an environmental science field such as hydrology and/or Earth surface processes. See the advert for the full description and how to apply.
+
+- title: Postdoctoral Researcher – Usable Extreme Weather Projections at Impact-Relevant Scales
+  organisation: Max Planck Institute of Geoanthropology (MPI-GEA), Jena, Germany
+  # Kept at the site owner's request (10 Dec 2026) despite being older than the 45-day rule.
+  advertised: 2026-10-23
+  closes: Open until filled
+  details: Postdoc · 3 years, with option of extension · Starts 1 January 2027 (flexible) · Jena
+  url: https://jobrxiv.org/job/postdoctoral-researcher-m-f-d-usable-extreme-weather-projections-at-impact-relevant-scales/
+  body: |
+    A postdoc in the Carl Zeiss Stiftung Independent Research Group on High-End Climate Risks (CZS-HECR), led by Dr Kai Kornhuber, which studies worst-case climate outcomes from unprecedented and compounding extremes to their societal impacts. The project aims to improve climate model projections of extreme weather at impact-relevant scales and quantify biases in climate data, using AI and machine learning methods.
+
+- title: Assistant Professor of Climate Data Science (tenure-track)
+  organisation: Boston University, Department of Earth & Environment, USA
+  advertised: 2026-12-10
+  advertised_label: Listed December 2026
+  closes: Not stated in the advert
+  details: Tenure-track faculty · Starts 1 July 2027 · Boston, Massachusetts
+  url: https://jbhe.com/jbhejobs/bu-asst-professor-climate-data-science/
+  body: |
+    Part of Boston University's cluster hire in Environmental Data Science. BU particularly welcomes candidates whose research focuses on the physical basis of climate, climate variability and climate change, and who use data science methods to understand how the climate system is changing and how this affects the global environment.

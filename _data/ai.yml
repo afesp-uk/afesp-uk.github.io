@@ -202,6 +202,12 @@ events:
     url: https://neurips.cc/virtual/2026/workshop/137637
 
 news:
+  - date: 2026-12-09
+    title: High-resolution large ensemble for extreme precipitation forecasting with multiple AI weather models
+    source: npj Climate and Atmospheric Science
+    summary: Presents a framework that uses several AI weather models to generate high-resolution large ensembles for extreme precipitation over the western United States, at far lower cost than conventional ensembles. It outperformed traditional approaches on some measures but under-represented uncertainty relative to actual forecast errors.
+    url: https://www.nature.com/articles/s41612-026-01610-6
+
   - date: 2026-12-04
     title: "AI is transforming weather forecasting. But observation gaps could undermine its potential"
     source: Yale Climate Connections

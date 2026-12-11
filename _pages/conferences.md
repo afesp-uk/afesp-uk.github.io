@@ -577,13 +577,13 @@ nav_order: 6
   A joint WCRP science meeting on understanding, explaining and predicting changes in the large-scale atmospheric circulation and in extremes.
 - [**RMetS: 12th UK National Climate Dynamics Workshop (22-23 Jun, 2027):**](https://www.rmets.org/event/12th-uk-national-climate-dynamics-workshop)<br>
   Royal Meteorological Society workshop.
+- [**WMO 9th Workshop on the Impact of Observing Systems on Numerical Weather and Earth System Predictions (27-30 Sep, 2027; hosted by the Meteorological Service of Canada, ECCC; hybrid):**](https://wmo.int/events/workshop/wmo-9th-workshop-impact-of-observing-systems-numerical-weather-and-earth-system-predictions-and-0)<br>
+  The ninth WMO Impact Workshop brings together experts to share evidence on how observing systems improve numerical weather and Earth system prediction, and how that evidence should shape the design and evolution of observing networks. Attend in person or online; abstracts are due by 15 May 2027.
 - [**Workshop on Tuning and Calibration of Earth System Models (15-19 Nov, 2027; Offenbach, Germany):**](https://www.wcrp-esmo.org/activities/workshop-on-tuning-and-calibration-of-earth-system-models)<br>
   A WCRP Earth System Modelling and Observations (ESMO) workshop on methods for tuning and calibrating Earth system models.
 
 ## Upcoming talks and seminars
 
-- [**GEWEX ML4LM webinar: Key challenges and new scientific studies for improving our understanding of the land-atmosphere system (10 Dec, 2026, 15:30 UTC; online):**](https://www.gewex.org/event/2026-ml4lm-webinar-series-key-challenges-and-new-scientific-studies-for-improving-our-understanding-of-the-l-a-system/)<br>
-  Part of the GEWEX 2026 Machine Learning for Land Modelling (ML4LM) webinar series.
 - [**RMetS: Art and the Atmosphere: How the Impressionists captured the modifications of clouds (15 Dec, 2026):**](https://www.rmets.org/event/art-and-atmosphere-how-impressionists-captured-modifications-clouds)<br>
   Royal Meteorological Society, Scottish Local Centre.
 - [**CLIVAR PROS4SORP webinar: Kristen Krumhardt (17 Dec, 2026; online):**](https://www.clivar.org/events/pros4sorp-dr-kristen-krumhardt)<br>

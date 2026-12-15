@@ -194,6 +194,13 @@ events:
     url: https://neurips.cc/virtual/2026/workshop/137637
 
 news:
+  - date: 2026-11-12
+    title: "AFESP PhD student Karan Ruparell presents AI flood forecasting at Anticipation Hub Community Conversation #40"
+    source: Anticipation Hub
+    summary: At the "New technology for anticipatory action" community conversation, Karan presented work with ECMWF and Google Research on localising global AI flood forecasting models for anticipatory action. The recording is on YouTube.
+    url: https://www.youtube.com/watch?v=Kjb8VPzuKTQ
+    afesp: true
+
   - date: 2026-12-09
     title: High-resolution large ensemble for extreme precipitation forecasting with multiple AI weather models
     source: npj Climate and Atmospheric Science

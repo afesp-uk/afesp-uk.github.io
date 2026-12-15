@@ -4,6 +4,39 @@
 #     image (in assets/img/highlights/) with alt text and an optional caption, text (one or more paragraphs),
 #     links (title + url).
 
+- date: 2026-12-15
+  title: "Hydra-LSTM: one river-forecasting model, shared across catchments but tailored to each"
+  people:
+    - name: Karan Ruparell
+      anchor: karan-ruparell
+    - name: Robert J. Marks
+    - name: Andy Wood (NCAR)
+    - name: Kieran M. R. Hunt
+      anchor: kieran-hunt
+    - name: Hannah L. Cloke
+      anchor: hannah-cloke
+    - name: Christel Prudhomme
+      anchor: christel-prudhomme
+    - name: Florian Pappenberger
+      anchor: florian-pappenberger
+    - name: Matthew Chantry (ECMWF)
+  project: /projects/phd_karan_ruparell/
+  image: highlights/ruparell_hydra_lstm.png
+  image_alt: "Diagram of the Hydra-LSTM. Data available everywhere (static catchment attributes and reanalysis) feed a shared Hydra Body, whose encodings go to a Multi-Catchment Hydra Head and, together with additional data for one catchment, to a Single-Catchment Hydra Head. Both heads output 10%, 50% and 90% quantile predictions."
+  caption: "The Hydra-LSTM: a shared body learns general hydrology from data available everywhere, and interchangeable heads turn its output into probabilistic forecasts, either for all catchments or for one catchment using extra local data."
+  text:
+    - "Machine-learning river forecasts work best when one model is trained on many rivers at once, but such a model can only use inputs that exist for every river. Local forecasters often have extra data for their own river, such as past river-flow measurements, upstream gauges or radar, and today they cannot add it without retraining the whole model. Karan Ruparell's Hydra-LSTM solves this by splitting the model in two: a shared body, trained on all catchments with globally available data, learns general hydrology, and small heads on top of it can be tailored to a single catchment and given whatever extra data that catchment has."
+    - "Tested on 2-day-ahead river discharge prediction in the western United States, Hydra-LSTM with catchment-specific heads using historical river discharge outperformed both one large model trained on every catchment and separate models trained on each catchment alone. The design means a large centre can train the shared model once, while local forecasters add their own data. The model was developed during Karan's visit to NCAR in Boulder, Colorado, and published in Artificial Intelligence for the Earth Systems (AMS) in 2025; he has since applied it, with the Yamazaki Lab at the University of Tokyo, to rivers controlled by reservoirs."
+  links:
+    - title: "AIES paper (AMS)"
+      url: https://doi.org/10.1175/AIES-D-24-0103.1
+    - title: "Code (GitHub)"
+      url: https://github.com/kruparell/Hydra_LSTM-River-Flow-Forecasting-in-the-Northern-US
+    - title: "Follow-up preprint: reservoir-influenced gauges (EGUsphere)"
+      url: https://doi.org/10.5194/egusphere-2026-2909
+    - title: "Talk slides (PDF)"
+      url: /assets/pdf/ruparell_dtp2024_slides.pdf
+
 - date: 2026-10-30
   title: "AdHImEx: accurate transport for long time steps on any grid"
   people:

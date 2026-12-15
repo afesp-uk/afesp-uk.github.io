@@ -2,7 +2,7 @@
 layout: page
 title: "Improving river streamflow forecasts using deep learning techniques"
 description:
-img:
+img: assets/img/ruparell_card.png
 importance: 4
 category: PhD projects
 ---
@@ -20,6 +20,8 @@ category: PhD projects
 **Description**: This project builds machine learning models to improve river discharge forecasts, mostly at the global scale. It looks at how to build models that generalise across many catchments (the Hydra-LSTM, a semi-shared architecture for prediction across watersheds), how to produce ensemble forecasts that capture the uncertainty in river flow, including forecasts that are coherent in time and space, and how to handle awkward cases such as rivers influenced by reservoirs.
 
 A thread running through the work is what research is needed to improve operational flood forecasting, and how better forecasts can help local forecasters and humanitarian organisations make better decisions, for example in anticipatory action.
+
+**Highlight**: [Hydra-LSTM: one river-forecasting model, shared across catchments but tailored to each]({{ '/' | relative_url }}#hydra-lstm-one-river-forecasting-model-shared-across-catchments-but-tailored-to-each)
 
 **Research Visits & Collaborations**:
 

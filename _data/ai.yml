@@ -201,6 +201,13 @@ news:
     url: https://www.youtube.com/watch?v=Kjb8VPzuKTQ
     afesp: true
 
+  - date: 2026-08-11
+    title: "AFESP PhD student Karan Ruparell on BBC Radio 5: AI river-flow models show UK droughts unlikely to ease soon"
+    source: University of Reading Expert Comment
+    summary: Karan, who builds AI river-flow forecasting models, spoke on BBC Radio 5 and in a University of Reading Expert Comment about the UK's third drought in five years, what AI river-flow models suggest about how long it will last, and its knock-on effects on wildfires, crops and heat risk.
+    url: https://www.reading.ac.uk/news/2026/Expert-Comment/Droughts-unlikely-to-ease-soon-AI-models-show-expert-comments
+    afesp: true
+
   - date: 2026-12-09
     title: High-resolution large ensemble for extreme precipitation forecasting with multiple AI weather models
     source: npj Climate and Atmospheric Science

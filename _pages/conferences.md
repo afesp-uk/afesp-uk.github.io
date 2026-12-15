@@ -867,6 +867,11 @@ nav_order: 6
 - **Machine learning approaches to turbulence representation**<br>
   S. K. Panda<br>
   Royal Meteorological Society Early Career Scientists Conference 2024, United Kingdom | Oral presentation | 2024
+- **EGU General Assembly 2026**<br>
+  [**AI-generated ensemble river flow forecasting: Using rollout and an additional noise input to build ensemble forecasts**]({{ '/assets/pdf/ruparell_egu2026_slides.pdf' | relative_url }})<br>
+  Karan Ruparell, Kieran Hunt, Hannah Cloke, Christel Prudhomme, Florian Pappenberger, Matthew Chantry<br>
+  Vienna, Austria | Oral presentation | 3–8 May 2026<br>
+  DOI: [10.5194/egusphere-egu26-2804](https://doi.org/10.5194/egusphere-egu26-2804)
 - **NCAS Staff Meeting 2026**<br>
   **Data and AI in Urban Climate Science**<br>
   Sharar Ahmadi<br>
@@ -874,6 +879,10 @@ nav_order: 6
 
 ## Contributions to workshops
 
+- **14th Global Dialogue Platform on Anticipatory Humanitarian Action**<br>
+  **Anticipation Hub × Google workshop on AI for Anticipatory Action**<br>
+  Karan Ruparell (for ECMWF and Google Research)<br>
+  Berlin, Germany | Presentation | 20–22 October 2026
 - **Ver-AI Workshop 2026**<br>
   Mehzooz Nizar<br>
   Oral presentation | 2026
@@ -910,6 +919,16 @@ nav_order: 6
 
 ## Other presentations and outreach activities
 
+- **Anticipation Hub Community Conversation #40: New technology for anticipatory action**<br>
+  [**Localising global flood models (work with ECMWF and Google Research)**](https://www.youtube.com/watch?v=Kjb8VPzuKTQ)<br>
+  Karan Ruparell<br>
+  Online | Presentation | 12 November 2026
+- [**AI models show devastating droughts unlikely to ease soon**](https://www.reading.ac.uk/news/2026/Expert-Comment/Droughts-unlikely-to-ease-soon-AI-models-show-expert-comments)<br>
+  Karan Ruparell<br>
+  BBC Radio 5 interview and University of Reading Expert Comment | Media | August 2026
+- [**Using AI in river forecasting: what, why, and how**]({{ '/assets/pdf/ruparell_recursive2025_slides.pdf' | relative_url }})<br>
+  Karan Ruparell<br>
+  Recursive, Tokyo, Japan | Invited talk | 16 July 2025
 - **Advancing the Frontiers of Earth System Prediction**<br>
   Mark Muetzelfeldt<br>
   Institute of Climate Change (IPI) Seminar Series, Universiti Kebangsaan Malaysia | Invited seminar | November 2026

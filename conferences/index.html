@@ -180,7 +180,7 @@
   .ev-year-group > ul.ev-timeline {
     margin-top: 0.75rem;
   }
-  /* AFESP events: their own column on the right on wide screens, at the top on narrow ones. */
+  /* AFESP events: a full-width band at the top of the page, with the event cards side by side. */
   .ev-side {
     padding: 1rem 1.1rem 0.6rem;
     margin-bottom: 1.5rem;
@@ -192,34 +192,13 @@
     margin-top: 0;
   }
   .ev-side ul.ev-upcoming {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
   }
   .ev-side .ev-archive .ev-year-group {
     margin-left: 0.25rem;
   }
-  @media (min-width: 992px) {
-    .ev-layout {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) 290px;
-      gap: 1.75rem;
-      align-items: start;
-    }
-    .ev-layout > .ev-main {
-      grid-column: 1;
-      grid-row: 1;
-    }
-    .ev-layout > .ev-side {
-      grid-column: 2;
-      grid-row: 1;
-      position: sticky;
-      top: 5rem;
-      max-height: calc(100vh - 6rem);
-      overflow-y: auto;
-      margin-bottom: 0;
-    }
-    .ev .ev-main > h2:first-child {
-      margin-top: 0;
-    }
+  .ev .ev-main > h2:first-child {
+    margin-top: 0;
   }
   /* Past AFESP events: one collapsible archive, then a collapsible block per year. */
   .ev-archive {
@@ -852,8 +831,8 @@
       anchor.after(bar);
     }
 
-    // AFESP events get their own column on the right of the page (on wide screens);
-    // everything else stays in the main column on the left. On narrow screens AFESP events stay at the top.
+    // AFESP events go in their own full-width band at the top of the page, with the cards side by side;
+    // everything else follows below.
     const afespH2 = Array.from(article.querySelectorAll(":scope > h2")).find((h) => /^afesp events/i.test(h.textContent.trim()));
     if (afespH2) {
       const side = document.createElement("aside");

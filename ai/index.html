@@ -238,7 +238,7 @@
   .ai-card-afesp .ai-tag {
     margin: 0 0.35rem 0 0;
   }
-  /* AFESP conferences and workshops: their own column on the right on wide screens, first on narrow ones. */
+  /* AFESP conferences and workshops: a full-width band at the top of the page, with the cards side by side. */
   .ai-side {
     padding: 0.2rem 1.1rem 0.8rem;
     margin-top: 1.5rem;
@@ -254,31 +254,8 @@
   .ai .ai-main > h2.ai-h:first-child {
     margin-top: 1.5rem;
   }
-  .ai-side .ai-grid {
-    grid-template-columns: 1fr;
-  }
   .ai-side .ai-year-group {
     margin-left: 0.25rem;
-  }
-  @media (min-width: 992px) {
-    .ai-layout {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) 290px;
-      gap: 1.75rem;
-      align-items: start;
-    }
-    .ai-layout > .ai-main {
-      grid-column: 1;
-      grid-row: 1;
-    }
-    .ai-layout > .ai-side {
-      grid-column: 2;
-      grid-row: 1;
-      position: sticky;
-      top: 5rem;
-      max-height: calc(100vh - 6rem);
-      overflow-y: auto;
-    }
   }
   /* Past AFESP conferences and workshops: one collapsible archive, then a collapsible block per year. */
   .ai-archive {

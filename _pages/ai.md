@@ -591,7 +591,7 @@ target="_blank" rel="noopener"
        then everything else below. -->
   <div class="ai-layout">
   <aside class="ai-side" aria-label="AFESP conferences and workshops">
-  <h2 class="ai-h" id="afesp-events">AFESP conferences and workshops</h2>
+  <h2 class="ai-h" id="afesp-events">AFESP conferences and workshops <span class="ai-count" data-count="afesp"></span></h2>
   <ul class="ai-grid ai-afesp-upcoming">
     {{ afesp_cards }}
   </ul>
@@ -729,8 +729,7 @@ target="_blank" rel="noopener"
       archive.querySelector('[data-count="afesp-past"]').textContent = pastAfesp.length;
       archive.hidden = false;
     }
-    const afespCount = root.querySelector('[data-count="afesp"]');
-    if (afespCount) afespCount.textContent = afesp.children.length;
+    root.querySelector('[data-count="afesp"]').textContent = afesp.children.length;
     root.querySelector('[data-empty="afesp"]').hidden = afesp.children.length > 0;
 
     let next = null;

@@ -27,7 +27,7 @@ ai_projects:
 ---
 
 <!-- Events and news are kept in _data/ai.yml. Add an entry there and it appears here, sorted by date;
-     finished events drop off the page by themselves (AFESP's own events move to the past AFESP archive). -->
+     finished events drop off the page by themselves. -->
 
 <style>
   .afai {
@@ -263,117 +263,6 @@ ai_projects:
   .afai-card-afesp .afai-tag {
     margin: 0 0.35rem 0 0;
   }
-  /* AFESP conferences and workshops: a full-width band at the top of the page, with the cards side by side. */
-  .afai-side {
-    padding: 0.2rem 1.1rem 0.8rem;
-    margin-top: 1.5rem;
-    border-radius: 14px;
-    border: 1px solid rgba(31, 157, 85, 0.35);
-    background: linear-gradient(180deg, rgba(31, 157, 85, 0.07), transparent 60%);
-  }
-  .afai .afai-side > h2.afai-h:first-child {
-    margin-top: 0.9rem;
-    font-size: 1.35rem;
-    line-height: 1.25;
-  }
-  .afai .afai-main > h2.afai-h:first-child {
-    margin-top: 1.5rem;
-  }
-  /* On wide screens: upcoming AFESP conferences and workshops on the left, the past archive on the right. */
-  @media (min-width: 992px) {
-    .afai-side {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-      /* Three content rows on the left, then a filler row that takes up any extra height of the right column. */
-      grid-template-rows: auto auto auto 1fr;
-      column-gap: 2rem;
-      align-items: start;
-    }
-    .afai-side > h2.afai-h,
-    .afai-side > .afai-afesp-upcoming,
-    .afai-side > .afai-empty {
-      grid-column: 1;
-    }
-    .afai-side > .afai-archive {
-      grid-column: 2;
-      grid-row: 1 / -1;
-      margin-top: 0.9rem;
-      padding-left: 1.5rem;
-      border-left: 1px solid rgba(31, 157, 85, 0.3);
-    }
-    .afai-side > .afai-afesp-upcoming {
-      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-    }
-  }
-  /* Past AFESP conferences and workshops: the year blocks sit side by side too, wrapping when there is no room. */
-  .afai-side .afai-archive-years {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: flex-start;
-    column-gap: 1.25rem;
-  }
-  .afai-side .afai-year-group {
-    max-width: 100%;
-    margin-left: 0.25rem;
-  }
-  .afai-side .afai-year-group > .afai-grid {
-    display: flex;
-    flex-wrap: wrap;
-  }
-  .afai-side .afai-year-group > .afai-grid > li {
-    width: 260px;
-  }
-  /* Past AFESP conferences and workshops: one collapsible archive, then a collapsible block per year. */
-  .afai-archive {
-    margin-top: 1rem;
-  }
-  .afai-archive > summary,
-  .afai-year-group > summary {
-    display: flex;
-    align-items: center;
-    gap: 0.55rem;
-    padding: 0.4rem 0.25rem;
-    font-weight: 700;
-    cursor: pointer;
-    list-style: none;
-  }
-  .afai-archive > summary {
-    color: var(--afai-muted);
-  }
-  .afai-year-group > summary {
-    color: var(--afai-a);
-    border-bottom: 1px solid var(--afai-line);
-  }
-  .afai-archive > summary::-webkit-details-marker,
-  .afai-year-group > summary::-webkit-details-marker {
-    display: none;
-  }
-  .afai-archive > summary::before,
-  .afai-year-group > summary::before {
-    content: "▸";
-    display: inline-block;
-    transition: transform 0.2s ease;
-  }
-  .afai-archive[open] > summary::before,
-  .afai-year-group[open] > summary::before {
-    transform: rotate(90deg);
-  }
-  .afai-year-count {
-    font-size: 0.75rem;
-    font-weight: 600;
-    padding: 0.05rem 0.5rem;
-    border-radius: 999px;
-    border: 1px solid currentColor;
-  }
-  .afai-year-group {
-    margin: 0.3rem 0 0.8rem 1rem;
-  }
-  .afai-year-group > .afai-grid {
-    margin-top: 0.75rem;
-  }
-  .afai-past .afai-card {
-    opacity: 0.88;
-  }
   .afai-recent .afai-card {
     opacity: 0.88;
   }
@@ -565,10 +454,9 @@ ai_projects:
   </div>
 
 {%- comment -%}
-Each event card is built once; events with afesp: true go to the AFESP conferences and workshops section, the rest to
-Upcoming workshops & conferences. The script below moves finished events to their archive.
+Each event card is built once and goes to Upcoming workshops & conferences (AFESP's own events carry an AFESP tag).
+The script below removes finished events.
 {%- endcomment -%}
-{%- assign afesp_cards = "" -%}
 {%- assign other_cards = "" -%}
 {%- for e in ai_events -%}
 {% assign e_end = e.end | default: e.start %}
@@ -608,28 +496,8 @@ target="_blank" rel="noopener"
 </{{ e_tag }}>
 </li>
 {%- endcapture -%}
-{%- if e.afesp -%}
-{%- assign afesp_cards = afesp_cards | append: card -%}
-{%- else -%}
 {%- assign other_cards = other_cards | append: card -%}
-{%- endif -%}
 {%- endfor %}
-
-  <!-- Below the banner: AFESP conferences and workshops in a full-width band with the cards side by side,
-       then everything else below. -->
-  <div class="afai-layout">
-  <aside class="afai-side" aria-label="AFESP conferences and workshops">
-  <h2 class="afai-h" id="afesp-events">AFESP conferences and workshops <span class="afai-count" data-count="afesp"></span></h2>
-  <ul class="afai-grid afai-afesp-upcoming">
-    {{ afesp_cards }}
-  </ul>
-  <p class="afai-empty" data-empty="afesp" hidden>No upcoming AFESP conferences or workshops at the moment.</p>
-  <details class="afai-archive" hidden>
-    <summary><span>Past AFESP conferences and workshops</span><span class="afai-year-count" data-count="afesp-past"></span></summary>
-    <div class="afai-archive-years"></div>
-  </details>
-  </aside>
-  <div class="afai-main">
 
   <h2 class="afai-h" id="upcoming">Upcoming workshops &amp; conferences <span class="afai-count" data-count="upcoming"></span></h2>
   <div class="afai-chips" role="group" aria-label="Filter events by type">
@@ -702,8 +570,6 @@ target="_blank" rel="noopener"
       </li>
     {% endfor %}
   </ul>
-  </div>
-  </div>
 </div>
 
 <script>
@@ -723,45 +589,8 @@ target="_blank" rel="noopener"
     const items = Array.from(upcoming.children);
     items.filter((li) => parse(li.dataset.end) < today).forEach((li) => li.remove());
 
-    // AFESP conferences and workshops: finished ones go into the collapsible "Past AFESP conferences and workshops" archive, grouped into
-    // collapsible years (newest first; only the newest year starts open).
-    const afesp = root.querySelector(".afai-afesp-upcoming");
-    const archive = root.querySelector(".afai-archive");
-    const pastAfesp = Array.from(afesp.children).filter((li) => li.dataset.past === "1" || parse(li.dataset.end) < today);
-    if (pastAfesp.length) {
-      const byYear = new Map();
-      pastAfesp
-        .sort((a, b) => parse(b.dataset.end) - parse(a.dataset.end))
-        .forEach((li) => {
-          const y = li.dataset.end.slice(0, 4);
-          if (!byYear.has(y)) byYear.set(y, []);
-          byYear.get(y).push(li);
-        });
-      const years = archive.querySelector(".afai-archive-years");
-      Array.from(byYear.keys())
-        .sort((a, b) => Number(b) - Number(a))
-        .forEach((y, i) => {
-          const det = document.createElement("details");
-          det.className = "afai-year-group";
-          det.open = i === 0;
-          const sum = document.createElement("summary");
-          sum.innerHTML = `<span class="afai-year-label"></span><span class="afai-year-count"></span>`;
-          sum.querySelector(".afai-year-label").textContent = y;
-          sum.querySelector(".afai-year-count").textContent = byYear.get(y).length;
-          const ul = document.createElement("ul");
-          ul.className = "afai-grid afai-past";
-          byYear.get(y).forEach((li) => ul.appendChild(li));
-          det.append(sum, ul);
-          years.appendChild(det);
-        });
-      archive.querySelector('[data-count="afesp-past"]').textContent = pastAfesp.length;
-      archive.hidden = false;
-    }
-    root.querySelector('[data-count="afesp"]').textContent = afesp.children.length;
-    root.querySelector('[data-empty="afesp"]').hidden = afesp.children.length > 0;
-
     let next = null;
-    [...afesp.children, ...upcoming.children]
+    [...upcoming.children]
       .sort((a, b) => parse(a.dataset.start) - parse(b.dataset.start))
       .forEach((li) => {
       const start = parse(li.dataset.start);
@@ -791,7 +620,7 @@ target="_blank" rel="noopener"
 
     // Count-up for the number of upcoming events, and a "next up" line in the banner.
     const stat = root.querySelector('[data-stat="upcoming"]');
-    const total = upcoming.children.length + afesp.children.length;
+    const total = upcoming.children.length;
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduce) {
       stat.textContent = total;

@@ -322,7 +322,10 @@ ai_projects:
   .ai-year-group > summary::-webkit-details-marker {
     display: none;
   }
-  .ai-archive > summary::before,
+  /* No arrow before "Past AFESP conferences and workshops"; the year headings keep theirs. */
+  .ai-archive > summary::before {
+    content: none;
+  }
   .ai-year-group > summary::before {
     content: "▸";
     display: inline-block;

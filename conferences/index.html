@@ -194,8 +194,20 @@
   .ev-side ul.ev-upcoming {
     grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
   }
+  /* Past AFESP events: the year blocks sit side by side too, wrapping onto a new row when there is no room. */
   .ev-side .ev-archive .ev-year-group {
-    margin-left: 0.25rem;
+    display: inline-block;
+    vertical-align: top;
+    max-width: 100%;
+    margin: 0 1.25rem 0 0.25rem;
+  }
+  .ev-side .ev-archive ul.ev-past {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+  }
+  .ev-side .ev-archive ul.ev-past > li {
+    width: 260px;
   }
   .ev .ev-main > h2:first-child {
     margin-top: 0;

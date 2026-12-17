@@ -254,8 +254,23 @@
   .ai .ai-main > h2.ai-h:first-child {
     margin-top: 1.5rem;
   }
+  /* Past AFESP conferences and workshops: the year blocks sit side by side too, wrapping when there is no room. */
+  .ai-side .ai-archive-years {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    column-gap: 1.25rem;
+  }
   .ai-side .ai-year-group {
+    max-width: 100%;
     margin-left: 0.25rem;
+  }
+  .ai-side .ai-year-group > .ai-grid {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .ai-side .ai-year-group > .ai-grid > li {
+    width: 260px;
   }
   /* Past AFESP conferences and workshops: one collapsible archive, then a collapsible block per year. */
   .ai-archive {

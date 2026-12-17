@@ -5,24 +5,24 @@
 </style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%9B%EF%B8%8F&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/assets/css/main.css?v=e272beb2a356f3d9abedbe97e457f5c2"> <link rel="canonical" href="https://afesp-uk.github.io/ai/"> <script src="/assets/js/theme.js?v=7af685e2ba20b37fef545c97b8064050"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
     initTheme();
   </script> </head> <body class="fixed-top-nav "> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> AFESP </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">home </a> </li> <li class="nav-item "> <a class="nav-link" href="/about/">about </a> </li> <li class="nav-item "> <a class="nav-link" href="/people/">people </a> </li> <li class="nav-item "> <a class="nav-link" href="/collaborators/">collaborators </a> </li> <li class="nav-item "> <a class="nav-link" href="/projects/">projects </a> </li> <li class="nav-item "> <a class="nav-link" href="/repositories/">repositories </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/conferences/">events </a> </li> <li class="nav-item "> <a class="nav-link" href="/doc/">computational support </a> </li> <li class="nav-item active"> <a class="nav-link" href="/ai/">AI <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/teaching/">methods </a> </li> <li class="nav-item "> <a class="nav-link" href="/funding/">funding </a> </li> <li class="nav-item "> <a class="nav-link" href="/open-positions/">open positions </a> </li> <li class="nav-item "> <a class="nav-link" href="/useful-links/">useful links </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">AI</h1> <p class="post-description">Workshops, conferences and news on artificial intelligence and machine learning in weather and climate science.</p> </header> <article> <style>
-  .ai {
-    --ai-a: #1565c0;
-    --ai-b: #6a3fb5;
-    --ai-c: #00897b;
-    --ai-line: var(--global-divider-color);
-    --ai-card: var(--global-card-bg-color);
-    --ai-muted: var(--global-text-color-light);
+  .afai {
+    --afai-a: #1565c0;
+    --afai-b: #6a3fb5;
+    --afai-c: #00897b;
+    --afai-line: var(--global-divider-color);
+    --afai-card: var(--global-card-bg-color);
+    --afai-muted: var(--global-text-color-light);
   }
-  html[data-theme="dark"] .ai {
-    --ai-a: #64b5f6;
-    --ai-b: #b39ddb;
-    --ai-c: #4db6ac;
+  html[data-theme="dark"] .afai {
+    --afai-a: #64b5f6;
+    --afai-b: #b39ddb;
+    --afai-c: #4db6ac;
   }
   .post > .post-header {
     margin-bottom: 1.5rem;
   }
   /* Hero */
-  .ai-hero {
+  .afai-hero {
     position: relative;
     overflow: hidden;
     border-radius: 18px;
@@ -31,7 +31,7 @@
     background: linear-gradient(120deg, #0d47a1 0%, #4527a0 55%, #00796b 100%);
     box-shadow: 0 10px 30px rgba(30, 40, 120, 0.25);
   }
-  .ai-hero canvas {
+  .afai-hero canvas {
     position: absolute;
     inset: 0;
     width: 100%;
@@ -39,36 +39,36 @@
     opacity: 0.55;
     pointer-events: none;
   }
-  .ai-hero > *:not(canvas) {
+  .afai-hero > *:not(canvas) {
     position: relative;
   }
-  .ai-hero p,
-  .ai-hero .ai-stat,
-  .ai-hero .ai-stat b,
-  .ai-hero .ai-stat span,
-  .ai-hero .ai-next {
+  .afai-hero p,
+  .afai-hero .afai-stat,
+  .afai-hero .afai-stat b,
+  .afai-hero .afai-stat span,
+  .afai-hero .afai-next {
     color: #fff !important;
   }
-  .ai-hero h2 {
+  .afai-hero h2 {
     color: #fff !important;
     font-size: 1.7rem;
     font-weight: 800;
     margin: 0 0 0.5rem;
     border: 0 !important;
   }
-  .ai-hero p {
+  .afai-hero p {
     margin: 0;
     max-width: 46rem;
     font-size: 1.02rem;
     opacity: 0.95;
   }
-  .ai-stats {
+  .afai-stats {
     display: flex;
     flex-wrap: wrap;
     gap: 0.7rem;
     margin-top: 1.2rem;
   }
-  .ai-stat {
+  .afai-stat {
     background: rgba(255, 255, 255, 0.14);
     border: 1px solid rgba(255, 255, 255, 0.25);
     backdrop-filter: blur(4px);
@@ -76,49 +76,49 @@
     padding: 0.5rem 0.9rem;
     min-width: 7.5rem;
   }
-  .ai-stat b {
+  .afai-stat b {
     display: block;
     font-size: 1.6rem;
     line-height: 1.1;
   }
-  .ai-stat span {
+  .afai-stat span {
     font-size: 0.82rem;
     opacity: 0.9;
   }
-  .ai-next {
+  .afai-next {
     margin-top: 1rem;
     font-size: 0.92rem;
   }
-  .ai-next a {
+  .afai-next a {
     color: #fff;
     font-weight: 700;
     text-decoration: underline;
   }
   /* Section headings */
-  .ai h2.ai-h {
+  .afai h2.afai-h {
     display: flex;
     align-items: center;
     gap: 0.6rem;
     margin-top: 2.4rem;
-    color: var(--ai-a);
+    color: var(--afai-a);
   }
-  .ai h2.ai-h .ai-count {
+  .afai h2.afai-h .afai-count {
     font-size: 0.8rem;
     font-weight: 700;
     padding: 0.1rem 0.6rem;
     border-radius: 999px;
-    background: var(--ai-a);
+    background: var(--afai-a);
     color: #fff;
   }
   /* Filter chips */
-  .ai-chips {
+  .afai-chips {
     display: flex;
     flex-wrap: wrap;
     gap: 0.45rem;
     margin: 0.6rem 0 1rem;
   }
-  .ai-chip {
-    border: 1px solid var(--ai-line);
+  .afai-chip {
+    border: 1px solid var(--afai-line);
     background: transparent;
     color: inherit;
     border-radius: 999px;
@@ -126,13 +126,13 @@
     font-size: 0.88rem;
     cursor: pointer;
   }
-  .ai-chip.active {
-    background: var(--ai-a);
-    border-color: var(--ai-a);
+  .afai-chip.active {
+    background: var(--afai-a);
+    border-color: var(--afai-a);
     color: #fff;
   }
   /* Event cards */
-  .ai-grid {
+  .afai-grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
     gap: 1rem;
@@ -140,14 +140,14 @@
     padding: 0;
     margin: 0;
   }
-  .ai-card {
+  .afai-card {
     display: flex;
     flex-direction: column;
     height: 100%;
     padding: 1rem 1.1rem 1.05rem;
     border-radius: 14px;
-    border: 1px solid var(--ai-line);
-    background: var(--ai-card);
+    border: 1px solid var(--afai-line);
+    background: var(--afai-card);
     color: var(--global-text-color) !important;
     text-decoration: none !important;
     position: relative;
@@ -156,32 +156,32 @@
       transform 0.2s ease,
       box-shadow 0.2s ease;
   }
-  .ai-card::before {
+  .afai-card::before {
     content: "";
     position: absolute;
     left: 0;
     right: 0;
     top: 0;
     height: 4px;
-    background: linear-gradient(90deg, var(--ai-a), var(--ai-b), var(--ai-c));
+    background: linear-gradient(90deg, var(--afai-a), var(--afai-b), var(--afai-c));
   }
-  .ai-card:hover,
-  .ai-card:focus-visible {
+  .afai-card:hover,
+  .afai-card:focus-visible {
     transform: translateY(-3px);
     box-shadow: 0 12px 26px rgba(40, 50, 140, 0.16);
   }
-  .ai-top {
+  .afai-top {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 0.5rem;
     margin-bottom: 0.45rem;
   }
-  .ai-date {
+  .afai-date {
     font-weight: 800;
-    color: var(--ai-a);
+    color: var(--afai-a);
   }
-  .ai-kind {
+  .afai-kind {
     font-size: 0.7rem;
     font-weight: 700;
     letter-spacing: 0.05em;
@@ -189,23 +189,23 @@
     padding: 0.1rem 0.5rem;
     border-radius: 999px;
     background: rgba(106, 63, 181, 0.12);
-    color: var(--ai-b);
+    color: var(--afai-b);
   }
-  .ai-title {
+  .afai-title {
     font-weight: 700;
     line-height: 1.3;
     margin-bottom: 0.3rem;
   }
-  .ai-meta {
+  .afai-meta {
     font-size: 0.85rem;
-    color: var(--ai-muted);
+    color: var(--afai-muted);
     margin-bottom: 0.45rem;
   }
-  .ai-sum {
+  .afai-sum {
     font-size: 0.9rem;
     flex: 1;
   }
-  .ai-soon {
+  .afai-soon {
     align-self: flex-start;
     margin-top: 0.7rem;
     font-size: 0.78rem;
@@ -213,50 +213,50 @@
     padding: 0.15rem 0.6rem;
     border-radius: 999px;
     background: rgba(0, 137, 123, 0.13);
-    color: var(--ai-c);
+    color: var(--afai-c);
   }
-  .ai-soon.now {
+  .afai-soon.now {
     background: #e53935;
     color: #fff;
-    animation: ai-pulse 1.6s ease-in-out infinite;
+    animation: afai-pulse 1.6s ease-in-out infinite;
   }
-  @keyframes ai-pulse {
+  @keyframes afai-pulse {
     50% {
       opacity: 0.65;
     }
   }
   /* AFESP's own events (afesp: true in _data/ai.yml) stand out from the rest. */
-  .ai-card.ai-card-afesp {
+  .afai-card.afai-card-afesp {
     border: 2px solid #1f9d55;
-    background: linear-gradient(180deg, rgba(31, 157, 85, 0.1), transparent 70%), var(--ai-card);
+    background: linear-gradient(180deg, rgba(31, 157, 85, 0.1), transparent 70%), var(--afai-card);
     box-shadow: 0 6px 18px rgba(31, 157, 85, 0.18);
   }
-  .ai-card.ai-card-afesp::before {
+  .afai-card.afai-card-afesp::before {
     height: 6px;
-    background: linear-gradient(90deg, #1f9d55, var(--ai-c));
+    background: linear-gradient(90deg, #1f9d55, var(--afai-c));
   }
-  .ai-card-afesp .ai-tag {
+  .afai-card-afesp .afai-tag {
     margin: 0 0.35rem 0 0;
   }
   /* AFESP conferences and workshops: a full-width band at the top of the page, with the cards side by side. */
-  .ai-side {
+  .afai-side {
     padding: 0.2rem 1.1rem 0.8rem;
     margin-top: 1.5rem;
     border-radius: 14px;
     border: 1px solid rgba(31, 157, 85, 0.35);
     background: linear-gradient(180deg, rgba(31, 157, 85, 0.07), transparent 60%);
   }
-  .ai .ai-side > h2.ai-h:first-child {
+  .afai .afai-side > h2.afai-h:first-child {
     margin-top: 0.9rem;
     font-size: 1.35rem;
     line-height: 1.25;
   }
-  .ai .ai-main > h2.ai-h:first-child {
+  .afai .afai-main > h2.afai-h:first-child {
     margin-top: 1.5rem;
   }
   /* On wide screens: upcoming AFESP conferences and workshops on the left, the past archive on the right. */
   @media (min-width: 992px) {
-    .ai-side {
+    .afai-side {
       display: grid;
       grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
       /* Three content rows on the left, then a filler row that takes up any extra height of the right column. */
@@ -264,46 +264,46 @@
       column-gap: 2rem;
       align-items: start;
     }
-    .ai-side > h2.ai-h,
-    .ai-side > .ai-afesp-upcoming,
-    .ai-side > .ai-empty {
+    .afai-side > h2.afai-h,
+    .afai-side > .afai-afesp-upcoming,
+    .afai-side > .afai-empty {
       grid-column: 1;
     }
-    .ai-side > .ai-archive {
+    .afai-side > .afai-archive {
       grid-column: 2;
       grid-row: 1 / -1;
       margin-top: 0.9rem;
       padding-left: 1.5rem;
       border-left: 1px solid rgba(31, 157, 85, 0.3);
     }
-    .ai-side > .ai-afesp-upcoming {
+    .afai-side > .afai-afesp-upcoming {
       grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
     }
   }
   /* Past AFESP conferences and workshops: the year blocks sit side by side too, wrapping when there is no room. */
-  .ai-side .ai-archive-years {
+  .afai-side .afai-archive-years {
     display: flex;
     flex-wrap: wrap;
     align-items: flex-start;
     column-gap: 1.25rem;
   }
-  .ai-side .ai-year-group {
+  .afai-side .afai-year-group {
     max-width: 100%;
     margin-left: 0.25rem;
   }
-  .ai-side .ai-year-group > .ai-grid {
+  .afai-side .afai-year-group > .afai-grid {
     display: flex;
     flex-wrap: wrap;
   }
-  .ai-side .ai-year-group > .ai-grid > li {
+  .afai-side .afai-year-group > .afai-grid > li {
     width: 260px;
   }
   /* Past AFESP conferences and workshops: one collapsible archive, then a collapsible block per year. */
-  .ai-archive {
+  .afai-archive {
     margin-top: 1rem;
   }
-  .ai-archive > summary,
-  .ai-year-group > summary {
+  .afai-archive > summary,
+  .afai-year-group > summary {
     display: flex;
     align-items: center;
     gap: 0.55rem;
@@ -312,65 +312,65 @@
     cursor: pointer;
     list-style: none;
   }
-  .ai-archive > summary {
-    color: var(--ai-muted);
+  .afai-archive > summary {
+    color: var(--afai-muted);
   }
-  .ai-year-group > summary {
-    color: var(--ai-a);
-    border-bottom: 1px solid var(--ai-line);
+  .afai-year-group > summary {
+    color: var(--afai-a);
+    border-bottom: 1px solid var(--afai-line);
   }
-  .ai-archive > summary::-webkit-details-marker,
-  .ai-year-group > summary::-webkit-details-marker {
+  .afai-archive > summary::-webkit-details-marker,
+  .afai-year-group > summary::-webkit-details-marker {
     display: none;
   }
-  .ai-archive > summary::before,
-  .ai-year-group > summary::before {
+  .afai-archive > summary::before,
+  .afai-year-group > summary::before {
     content: "▸";
     display: inline-block;
     transition: transform 0.2s ease;
   }
-  .ai-archive[open] > summary::before,
-  .ai-year-group[open] > summary::before {
+  .afai-archive[open] > summary::before,
+  .afai-year-group[open] > summary::before {
     transform: rotate(90deg);
   }
-  .ai-year-count {
+  .afai-year-count {
     font-size: 0.75rem;
     font-weight: 600;
     padding: 0.05rem 0.5rem;
     border-radius: 999px;
     border: 1px solid currentColor;
   }
-  .ai-year-group {
+  .afai-year-group {
     margin: 0.3rem 0 0.8rem 1rem;
   }
-  .ai-year-group > .ai-grid {
+  .afai-year-group > .afai-grid {
     margin-top: 0.75rem;
   }
-  .ai-past .ai-card {
+  .afai-past .afai-card {
     opacity: 0.88;
   }
-  .ai-recent .ai-card {
+  .afai-recent .afai-card {
     opacity: 0.88;
   }
-  .ai-recent .ai-card::before {
-    background: var(--ai-line);
+  .afai-recent .afai-card::before {
+    background: var(--afai-line);
   }
-  .ai-recent .ai-date {
-    color: var(--ai-muted);
+  .afai-recent .afai-date {
+    color: var(--afai-muted);
   }
   /* News timeline */
-  .ai-news {
+  .afai-news {
     list-style: none;
     padding: 0 0 0 1.4rem;
     margin: 0;
     border-left: 3px solid transparent;
-    border-image: linear-gradient(var(--ai-a), var(--ai-b), var(--ai-c)) 1;
+    border-image: linear-gradient(var(--afai-a), var(--afai-b), var(--afai-c)) 1;
   }
-  .ai-news li {
+  .afai-news li {
     position: relative;
     margin-bottom: 1.15rem;
   }
-  .ai-news li::before {
+  .afai-news li::before {
     content: "";
     position: absolute;
     left: calc(-1.4rem - 8px);
@@ -379,31 +379,31 @@
     height: 13px;
     border-radius: 50%;
     background: var(--global-bg-color, #fff);
-    border: 3px solid var(--ai-b);
+    border: 3px solid var(--afai-b);
   }
-  .ai-news .ai-ndate {
+  .afai-news .afai-ndate {
     font-size: 0.82rem;
     font-weight: 700;
-    color: var(--ai-b);
+    color: var(--afai-b);
   }
-  .ai-news a.ai-ntitle {
+  .afai-news a.afai-ntitle {
     display: block;
     font-weight: 700;
     font-size: 1.02rem;
     color: var(--global-text-color);
   }
-  .ai-news a.ai-ntitle:hover {
-    color: var(--ai-a);
+  .afai-news a.afai-ntitle:hover {
+    color: var(--afai-a);
   }
-  .ai-news .ai-nsrc {
+  .afai-news .afai-nsrc {
     font-size: 0.82rem;
-    color: var(--ai-muted);
+    color: var(--afai-muted);
   }
-  .ai-news p {
+  .afai-news p {
     margin: 0.2rem 0 0;
     font-size: 0.92rem;
   }
-  .ai-tag {
+  .afai-tag {
     display: inline-block;
     margin-left: 0.4rem;
     font-size: 0.68rem;
@@ -416,111 +416,111 @@
     vertical-align: middle;
   }
   /* AFESP projects */
-  .ai-proj {
+  .afai-proj {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
     gap: 0.8rem;
   }
-  .ai-proj a {
+  .afai-proj a {
     display: block;
     padding: 0.8rem 0.95rem;
     border-radius: 12px;
-    border: 1px solid var(--ai-line);
-    border-left: 4px solid var(--ai-c);
-    background: var(--ai-card);
+    border: 1px solid var(--afai-line);
+    border-left: 4px solid var(--afai-c);
+    background: var(--afai-card);
     color: var(--global-text-color) !important;
     text-decoration: none !important;
     font-size: 0.92rem;
     line-height: 1.35;
     transition: transform 0.2s ease;
   }
-  .ai-proj a:hover {
+  .afai-proj a:hover {
     transform: translateY(-2px);
   }
-  .ai-proj small {
+  .afai-proj small {
     display: block;
     margin-top: 0.35rem;
-    color: var(--ai-muted);
+    color: var(--afai-muted);
   }
   /* Project cards with outputs (posters, papers, talks, data sets) get a highlight and a row of counts. */
-  .ai-proj a.ai-proj-has-outputs {
+  .afai-proj a.afai-proj-has-outputs {
     border-color: rgba(0, 137, 123, 0.45);
-    border-left-color: var(--ai-c);
-    background: linear-gradient(135deg, rgba(0, 137, 123, 0.08), transparent 70%), var(--ai-card);
+    border-left-color: var(--afai-c);
+    background: linear-gradient(135deg, rgba(0, 137, 123, 0.08), transparent 70%), var(--afai-card);
     box-shadow: 0 4px 14px rgba(0, 137, 123, 0.12);
   }
-  .ai-proj-outputs {
+  .afai-proj-outputs {
     display: flex;
     flex-wrap: wrap;
     gap: 0.3rem;
     margin-top: 0.55rem;
   }
-  .ai-out {
+  .afai-out {
     font-size: 0.72rem;
     font-weight: 700;
     padding: 0.08rem 0.5rem;
     border-radius: 999px;
     background: rgba(21, 101, 192, 0.1);
-    color: var(--ai-a);
+    color: var(--afai-a);
   }
-  .ai-out.ai-out-poster {
-    background: var(--ai-c);
+  .afai-out.afai-out-poster {
+    background: var(--afai-c);
     color: #fff;
   }
   /* Useful links */
-  .ai-links {
+  .afai-links {
     list-style: none;
     padding: 0;
     margin: 0;
     display: grid;
     gap: 0.6rem;
   }
-  .ai-links li {
+  .afai-links li {
     padding: 0.75rem 1rem;
     border-radius: 12px;
-    border: 1px solid var(--ai-line);
-    border-left: 4px solid var(--ai-b);
-    background: var(--ai-card);
+    border: 1px solid var(--afai-line);
+    border-left: 4px solid var(--afai-b);
+    background: var(--afai-card);
   }
-  .ai-links a {
+  .afai-links a {
     display: block;
     font-weight: 700;
   }
-  .ai-links span {
+  .afai-links span {
     display: block;
     font-size: 0.9rem;
-    color: var(--ai-muted);
+    color: var(--afai-muted);
   }
-  .ai-empty {
-    color: var(--ai-muted);
+  .afai-empty {
+    color: var(--afai-muted);
     font-style: italic;
   }
-  .ai-reveal {
+  .afai-reveal {
     opacity: 0;
     transform: translateY(14px);
     transition:
       opacity 0.5s ease,
       transform 0.5s ease;
   }
-  .ai-reveal.shown {
+  .afai-reveal.shown {
     opacity: 1;
     transform: none;
   }
   @media (prefers-reduced-motion: reduce) {
-    .ai-reveal {
+    .afai-reveal {
       opacity: 1;
       transform: none;
       transition: none;
     }
-    .ai-soon.now {
+    .afai-soon.now {
       animation: none;
     }
   }
-</style> <div class="ai"> <div class="ai-hero"> <canvas aria-hidden="true"></canvas> <h2>AI in weather and climate science</h2> <p> Machine learning is changing how we observe, model and predict the Earth system. This page collects upcoming workshops, conferences and news on AI for weather and climate, and the AFESP projects working in this area. </p> <div class="ai-stats"> <div class="ai-stat"> <b data-stat="upcoming">–</b><span>upcoming events</span> </div> <div class="ai-stat"> <b>8</b><span>news stories</span> </div> <div class="ai-stat"> <b>9</b><span>AFESP AI projects</span> </div> </div> <div class="ai-next" hidden=""></div> </div> <div class="ai-layout"> <aside class="ai-side" aria-label="AFESP conferences and workshops"> <h2 class="ai-h" id="afesp-events">AFESP conferences and workshops <span class="ai-count" data-count="afesp"></span> </h2> <ul class="ai-grid ai-afesp-upcoming"> <li class="ai-reveal" data-start="2025-11-04" data-end="2025-11-04" data-kind="Conference"> <div class="ai-card ai-card-afesp"> <div class="ai-top"> <span class="ai-date">4 Nov 2025</span> <span><span class="ai-tag">AFESP</span><span class="ai-kind">Conference</span> </span> </div> <div class="ai-title">AFESP Conference 2025</div> <div class="ai-meta">AFESP, with ECMWF, the Met Office and NCAS · Meadow Suite, Whiteknights Campus, University of Reading, RG6 6UR</div> <div class="ai-sum">The AFESP programme's 2025 conference.</div> </div> </li> <li class="ai-reveal" data-start="2026-11-02" data-end="2026-11-03" data-kind="Conference" data-past="1"> <div class="ai-card ai-card-afesp"> <div class="ai-top"> <span class="ai-date">2 Nov – 3 Nov 2026</span> <span><span class="ai-tag">AFESP</span><span class="ai-kind">Conference</span> </span> </div> <div class="ai-title">AFESP Conference 2026</div> <div class="ai-meta">AFESP, with ECMWF, the Met Office and NCAS · Henley Business School, Whiteknights Campus, University of Reading, RG6 6UD</div> <div class="ai-sum">Bringing together everyone in the AFESP programme, with keynote presenters, short talks from AFESP investigators and research scientists, PhD student poster sessions, and breakout sessions to shape future AFESP priorities.</div> </div> </li> </ul> <p class="ai-empty" data-empty="afesp" hidden="">No upcoming AFESP conferences or workshops at the moment.</p> <details class="ai-archive" hidden=""> <summary><span>Past AFESP conferences and workshops</span><span class="ai-year-count" data-count="afesp-past"></span></summary> <div class="ai-archive-years"></div> </details> </aside> <div class="ai-main"> <h2 class="ai-h" id="upcoming">Upcoming workshops &amp; conferences <span class="ai-count" data-count="upcoming"></span> </h2> <div class="ai-chips" role="group" aria-label="Filter events by type"> <button type="button" class="ai-chip active" data-kind="all">All</button> <button type="button" class="ai-chip" data-kind="Workshop">Workshops</button> <button type="button" class="ai-chip" data-kind="Conference">Conferences</button> <button type="button" class="ai-chip" data-kind="Webinar">Webinars &amp; seminars</button> </div> <ul class="ai-grid ai-upcoming"> <li class="ai-reveal" data-start="2027-01-10" data-end="2027-01-14" data-kind="Conference"> <a class="ai-card" href="https://annual.ametsoc.org/2027/program-events/conferences-and-symposia/26th-conference-on-artificial-intelligence-for-environmental-science/" target="_blank" rel="noopener"> <div class="ai-top"> <span class="ai-date">10 Jan – 14 Jan 2027</span> <span><span class="ai-kind">Conference</span> </span> </div> <div class="ai-title">26th Conference on Artificial Intelligence for Environmental Science</div> <div class="ai-meta">107th AMS Annual Meeting · Denver, CO, USA</div> <div class="ai-sum">AI for weather prediction, climate and subseasonal forecasting, satellite and radar data, data assimilation, disaster response and large language models in the weather sector.</div> </a> </li> <li class="ai-reveal" data-start="2027-01-26" data-end="2027-01-28" data-kind="Workshop"> <a class="ai-card" href="https://events.ecmwf.int/event/582/" target="_blank" rel="noopener"> <div class="ai-top"> <span class="ai-date">26 Jan – 28 Jan 2027</span> <span><span class="ai-kind">Workshop</span> </span> </div> <div class="ai-title">WeatherGenerator Community Hackathon</div> <div class="ai-meta">ECMWF and the WeatherGenerator project · Jena, Germany</div> <div class="ai-sum">Teams of two to five run and fine-tune the open-source WeatherGenerator model for their own applications, with a tutorial and mentor support. Free; rolling applications until places are filled.</div> </a> </li> <li class="ai-reveal" data-start="2027-02-04" data-end="2027-02-04" data-kind="Seminar"> <a class="ai-card" href="https://www.rmets.org/event/data-driven-climate-modelling-opportunities-and-challenges" target="_blank" rel="noopener"> <div class="ai-top"> <span class="ai-date">4 Feb 2027</span> <span><span class="ai-kind">Seminar</span> </span> </div> <div class="ai-title">Data-driven climate modelling: Opportunities and challenges</div> <div class="ai-meta">Royal Meteorological Society, West Midlands Local Centre · Royal Meteorological Society local centre meeting</div> <div class="ai-sum">A Royal Meteorological Society talk on the opportunities and challenges of data-driven (machine-learning) climate modelling.</div> </a> </li> <li class="ai-reveal" data-start="2027-02-15" data-end="2027-02-19" data-kind="Workshop"> <a class="ai-card" href="https://www.wcrp-esmo.org/activities/7th-systematic-error-workshop-2027" target="_blank" rel="noopener"> <div class="ai-top"> <span class="ai-date">15 Feb – 19 Feb 2027</span> <span><span class="ai-kind">Workshop</span> </span> </div> <div class="ai-title">7th WGNE Workshop on Systematic Errors in Weather and Earth System Models</div> <div class="ai-meta">WCRP Earth System Modelling and Observations (ESMO) and WGNE · IITM, Pune, India</div> <div class="ai-sum">Understanding and reducing systematic errors in physics-based and machine-learning-based weather and Earth system models, including explainability and AI/ML-assisted error attribution and intercomparison of AI and physics-based model outputs. The call for abstracts has closed.</div> </a> </li> <li class="ai-reveal" data-start="2027-02-17" data-end="2027-02-18" data-kind="Workshop"> <a class="ai-card" href="https://www.nat-esm.de/services/workshops-and-trainings/events/ws7_2027" target="_blank" rel="noopener"> <div class="ai-top"> <span class="ai-date">17 Feb – 18 Feb 2027</span> <span><span class="ai-kind">Workshop</span> </span> </div> <div class="ai-title">7th natESM Community Workshop</div> <div class="ai-meta">natESM (National Earth System Modelling Strategy, Germany) · Leipziger KUBUS, UFZ, Leipzig, Germany</div> <div class="ai-sum">Germany's Earth system modelling community workshop, including ICON-XPP model development and a talk on AI in weather and climate modelling by Peter Düben (ECMWF) with an interactive discussion. On site only.</div> </a> </li> <li class="ai-reveal" data-start="2027-02-22" data-end="2027-02-26" data-kind="Workshop"> <a class="ai-card" href="https://www.ihp.fr/en/events/ihp-school-artificial-intelligence-mathematicians-and-theoretical-physicists" target="_blank" rel="noopener"> <div class="ai-top"> <span class="ai-date">22 Feb – 26 Feb 2027</span> <span><span class="ai-kind">Workshop</span> </span> </div> <div class="ai-title">IHP School: Artificial Intelligence for Mathematicians and Theoretical Physicists</div> <div class="ai-meta">Institut Henri Poincaré (IHP) · Institut Henri Poincaré, Paris, France</div> <div class="ai-sum">A one-week school with lectures and hands-on labs for PhD students and early-career researchers in mathematics and theoretical physics who are new to AI, covering deep learning, generative AI and LLMs, AI-assisted research and agents, formal methods, and the wider aspects and limits of AI.</div> </a> </li> <li class="ai-reveal" data-start="2027-03-01" data-end="2027-03-05" data-kind="Workshop"> <a class="ai-card" href="https://elias-ai.eu/event/ellis-winter-school-2027-ai-ml-in-earth-system-science/" target="_blank" rel="noopener"> <div class="ai-top"> <span class="ai-date">1 Mar – 5 Mar 2027</span> <span><span class="ai-kind">Workshop</span> </span> </div> <div class="ai-title">ELLIS Winter School 2027: AI &amp; ML in Earth System Science</div> <div class="ai-meta">AI4PEX and ELIAS Horizon Europe projects and the ELLIS Unit Jena · Friedrich Schiller University Jena, Germany</div> <div class="ai-sum">A hands-on winter school on AI and machine learning for the land, ocean, atmosphere and biosphere, from foundation models and generative and agentic AI to trustworthy AI, with keynotes from Zhijing Jin, Tapio Schneider, Konstantin Klemmer and Peter Dueben. Fee €400; applications close 15 November 2026.</div> </a> </li> <li class="ai-reveal" data-start="2027-03-01" data-end="2027-03-03" data-kind="Workshop"> <a class="ai-card" href="https://events.ecmwf.int/event/591/" target="_blank" rel="noopener"> <div class="ai-top"> <span class="ai-date">1 Mar – 3 Mar 2027</span> <span><span class="ai-kind">Workshop</span> </span> </div> <div class="ai-title">Machine Learning pilot project all-hands meeting</div> <div class="ai-meta">ECMWF · See event page</div> <div class="ai-sum">An ECMWF meeting of its machine learning pilot project; participation may be limited to project members.</div> </a> </li> <li class="ai-reveal" data-start="2027-03-09" data-end="2027-03-11" data-kind="Workshop"> <a class="ai-card" href="https://zhongwei-zhang.github.io/Workshop_Heidelberg_2027/" target="_blank" rel="noopener"> <div class="ai-top"> <span class="ai-date">9 Mar – 11 Mar 2027</span> <span><span class="ai-kind">Workshop</span> </span> </div> <div class="ai-title">Statistics and AI for weather and climate science</div> <div class="ai-meta">KIT and University of Marburg · Heidelberg Academy of Sciences and Humanities, Germany</div> <div class="ai-sum">AI forecasts of extremes, dependence and physical consistency, uncertainty quantification, and AI versus physics-based models. Apply by 23 November 2026.</div> </a> </li> <li class="ai-reveal" data-start="2027-03-10" data-end="2027-03-10" data-kind="Workshop"> <a class="ai-card" href="https://www.rmets.org/event/masterclass-ensemble-forecasting-chaos-ai" target="_blank" rel="noopener"> <div class="ai-top"> <span class="ai-date">10 Mar 2027</span> <span><span class="ai-kind">Workshop</span> </span> </div> <div class="ai-title">RMetS Masterclass: Ensemble Forecasting: From Chaos to AI</div> <div class="ai-meta">Royal Meteorological Society · Royal Meteorological Society masterclass</div> <div class="ai-sum">A Royal Meteorological Society masterclass on ensemble forecasting, from chaos theory to AI-based ensembles.</div> </a> </li> <li class="ai-reveal" data-start="2027-04-04" data-end="2027-04-09" data-kind="Conference"> <a class="ai-card" href="https://meetingorganizer.copernicus.org/EGU27/sessionprogramme/5218" target="_blank" rel="noopener"> <div class="ai-top"> <span class="ai-date">4 Apr – 9 Apr 2027</span> <span><span class="ai-kind">Conference</span> </span> </div> <div class="ai-title">EGU General Assembly 2027</div> <div class="ai-meta">European Geosciences Union · Vienna, Austria and online</div> <div class="ai-sum">Europe's largest geoscience meeting, with sessions on machine learning and AI across the atmospheric, ocean, hydrology and Earth system science programmes.</div> </a> </li> <li class="ai-reveal" data-start="2027-04-14" data-end="2027-04-14" data-kind="Seminar"> <a class="ai-card" href="https://www.rmets.org/event/how-ai-transforming-our-understanding-and-prediction-weather-and-climate" target="_blank" rel="noopener"> <div class="ai-top"> <span class="ai-date">14 Apr 2027</span> <span><span class="ai-kind">Seminar</span> </span> </div> <div class="ai-title">How is AI Transforming Our Understanding and Prediction of Weather and Climate?</div> <div class="ai-meta">Royal Meteorological Society · Royal Meteorological Society national meeting</div> <div class="ai-sum">A Royal Meteorological Society national meeting on how AI is changing the understanding and prediction of weather and climate.</div> </a> </li> <li class="ai-reveal" data-start="2027-04-22" data-end="2027-04-22" data-kind="Workshop"> <a class="ai-card" href="https://climateainordics.com/events/2027-nordic-workshop" target="_blank" rel="noopener"> <div class="ai-top"> <span class="ai-date">22 Apr 2027</span> <span><span class="ai-kind">Workshop</span> </span> </div> <div class="ai-title">3rd Nordic Workshop on AI for Climate</div> <div class="ai-meta">Climate AI Nordics · Oslo, Norway</div> <div class="ai-sum">A one-day, in-person workshop with keynotes, oral presentations and a poster session on AI for climate, from Earth observation and multimodal modelling to mitigation, adaptation and sustainable AI. Registration has not opened yet.</div> </a> </li> <li class="ai-reveal" data-start="2027-05-25" data-end="2027-05-27" data-kind="Conference"> <a class="ai-card" href="https://www.wemcouncil.org/wp/icem2027-about/" target="_blank" rel="noopener"> <div class="ai-top"> <span class="ai-date">25 May – 27 May 2027</span> <span><span class="ai-kind">Conference</span> </span> </div> <div class="ai-title">ICEM 2027: The Smart Energy System: Weather, Climate and AI</div> <div class="ai-meta">World Energy &amp; Meteorology Council · Galzignano Terme, Padova, Italy</div> <div class="ai-sum">How weather and climate information and AI support smarter, more resilient energy systems, from forecasting and trading to planning and risk.</div> </a> </li> <li class="ai-reveal" data-start="2027-06-14" data-end="2027-06-16" data-kind="Conference"> <a class="ai-card" href="https://ml4eo.org/call-for-abstracts/" target="_blank" rel="noopener"> <div class="ai-top"> <span class="ai-date">14 Jun – 16 Jun 2027</span> <span><span class="ai-kind">Conference</span> </span> </div> <div class="ai-title">ML4EO: Machine Learning for Earth Observation</div> <div class="ai-meta">ML4EO · To be confirmed</div> <div class="ai-sum">AI and machine learning for Earth observation, remote sensing and environmental monitoring. Abstracts due 8 February 2027.</div> </a> </li> </ul> <p class="ai-empty" data-empty="upcoming" hidden="">No upcoming events listed yet.</p> <h2 class="ai-h" id="news">News</h2> <ul class="ai-news"> <li class="ai-reveal"> <span class="ai-ndate">9 December 2026</span> <a class="ai-ntitle" href="https://www.nature.com/articles/s41612-026-01610-6" target="_blank" rel="noopener">High-resolution large ensemble for extreme precipitation forecasting with multiple AI weather models</a> <span class="ai-nsrc">npj Climate and Atmospheric Science</span> <p>Presents a framework that uses several AI weather models to generate high-resolution large ensembles for extreme precipitation over the western United States, at far lower cost than conventional ensembles. It outperformed traditional approaches on some measures but under-represented uncertainty relative to actual forecast errors.</p> </li> <li class="ai-reveal"> <span class="ai-ndate">4 December 2026</span> <a class="ai-ntitle" href="https://wmo.int/media/news/artificial-intelligence-better-weather-climate-and-water-services-wmos-contribution-and-regional" target="_blank" rel="noopener">Artificial intelligence for better weather, climate and water services: WMO's contribution and regional perspectives</a> <span class="ai-nsrc">WMO</span> <p>WMO's Regional Office for Europe sets out how AI is changing weather, climate and water services, with regional initiatives, national applications and lessons for adopting AI responsibly across Region VI (Europe).</p> </li> <li class="ai-reveal"> <span class="ai-ndate">4 December 2026</span> <a class="ai-ntitle" href="https://yaleclimateconnections.org/2026/12/ai-is-transforming-weather-forecasting-but-observation-gaps-could-undermine-its-potential/" target="_blank" rel="noopener">AI is transforming weather forecasting. But observation gaps could undermine its potential</a> <span class="ai-nsrc">Yale Climate Connections</span> <p>Argues that the accuracy of any forecast model, AI or physics-based, is ultimately limited by the quality, quantity and timeliness of the observations that feed it, so shrinking observing networks could undermine the gains from AI weather models.</p> </li> <li class="ai-reveal"> <span class="ai-ndate">2 December 2026</span> <a class="ai-ntitle" href="https://www.scmp.com/news/china/science/article/3376493/how-ai-weather-forecasting-helping-chinas-data-centres-cut-electricity-costs" target="_blank" rel="noopener">How AI weather forecasting is helping China's data centres cut electricity costs</a> <span class="ai-nsrc">South China Morning Post</span> <p>Envision's Tianji AI weather foundation model forecasts up to 45 days ahead at 5 km and 10-minute resolution, and has led ECMWF's AI Weather Quest for sub-seasonal forecasts over several consecutive rounds.</p> </li> <li class="ai-reveal"> <span class="ai-ndate">1 December 2026</span> <a class="ai-ntitle" href="https://arxiv.org/abs/2607.05100" target="_blank" rel="noopener">ECMWF launches AIFS-SUBS, its first machine-learning sub-seasonal forecasts</a> <span class="ai-nsrc">ECMWF</span> <p>Experimental sub-seasonal forecasts from the AIFS framework (101 members, daily to day 46) are now available as charts in ecCharts and OpenCharts. Skill for surface variables is about the same as IFS, with better MJO-related tropical precipitation out to week 4, at roughly 200 times less energy at inference. ECMWF advises using it alongside IFS, not instead of it.</p> </li> <li class="ai-reveal"> <span class="ai-ndate">23 November 2026</span> <a class="ai-ntitle" href="https://wmo.int/media/project-update/aim-scale-and-partners-expand-ai-weather-forecasting-training-strengthen-national-weather-services" target="_blank" rel="noopener">AIM for Scale and partners expand AI weather forecasting training to strengthen national weather services for farmers</a> <span class="ai-nsrc">WMO</span> <p>Officials from 15 countries spent a week in Abu Dhabi learning to test, run and adopt advanced AI weather models for forecasts aimed at small-scale farmers. The programme, up from six countries in 2025, aims to reach 30 nations by 2027, with each delegation leaving with a basic working agricultural weather service.</p> </li> <li class="ai-reveal"> <span class="ai-ndate">20 November 2026</span> <a class="ai-ntitle" href="https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120" target="_blank" rel="noopener">New approach enables physically consistent AI models of chaotic systems</a> <span class="ai-nsrc">MIT News</span> <p>Sunbochen Tang, Navid Azizan and Themistoklis Sapsis (PNAS) add a learned energy-like function and enforce energy dissipation as a hard constraint, keeping AI models of weather, climate and turbulence within realistic bounds over long runs without suppressing their chaotic behaviour.</p> </li> <li class="ai-reveal"> <span class="ai-ndate">19 November 2026</span> <a class="ai-ntitle" href="https://www.ecmwf.int/en/about/media-centre/news/2026/forecast-box-piloting-portable-solution-running-ai-weather-forecasts" target="_blank" rel="noopener">Forecast-in-a-Box – piloting a portable solution for running AI weather forecasts</a> <span class="ai-nsrc">ECMWF</span> <p>ECMWF, MET Norway and Malawi's DCCMS are testing Forecast-in-a-Box, which lets national weather services produce AI forecasts on their own local infrastructure. The Malawi pilot uses a variant of MET Norway's Bris model tuned for Africa to improve early warnings for droughts, floods and cyclones, with more African countries and Destination Earth users to follow in 2027.</p> </li> </ul> <h2 class="ai-h" id="afesp-ai">AI in AFESP</h2> <p>AFESP-funded projects that use or develop AI and machine learning:</p> <div class="ai-proj"> <a href="/projects/1_project/" class="ai-reveal"> The ECWMF Land Surface Hydrology Foundation model (ECFoundLand) <small>Five-year projects</small> </a> <a href="/projects/phd_fernanda_pino_delgado/" class="ai-reveal ai-proj-has-outputs"> Understanding Sub-Seasonal Extremes in Semi-Arid Transition Zones: Using Machine-Learning to Enhance Predictability Signals for Early Action Decision-Making [STEP-AHEAD] <small>PhD project · Fernanda Pino Delgado</small> <span class="ai-proj-outputs"><span class="ai-out ai-out-poster">1 poster</span></span> </a> <a href="/projects/phd_jesse_gilbert/" class="ai-reveal ai-proj-has-outputs"> Large ensembles of machine learning forecasts for advanced nonlinear filters in atmospheric data assimilation <small>PhD project · Jesse Gilbert</small> <span class="ai-proj-outputs"><span class="ai-out ai-out-poster">1 poster</span></span> </a> <a href="/projects/phd_karan_ruparell/" class="ai-reveal ai-proj-has-outputs"> Improving river streamflow forecasts using deep learning techniques <small>PhD project · Karan Ruparell</small> <span class="ai-proj-outputs"><span class="ai-out ai-out-poster">2 posters</span><span class="ai-out">5 papers</span><span class="ai-out">4 talks</span></span> </a> <a href="/projects/phd_leong_wang_chung/" class="ai-reveal"> Improving subseasonal-to-seasonal forecasts in the tropics using AI <small>PhD project · Leong Wang Chung</small> </a> <a href="/projects/phd_marco_burderi/" class="ai-reveal"> Utilising AI emulators for subseasonal-to-seasonal forecasting: exploring sources of skill and hybrid forecasting approaches <small>PhD project · Marco Burderi</small> </a> <a href="/projects/phd_mehzooz_nizar/" class="ai-reveal ai-proj-has-outputs"> How skilful are AI-based forecasts of monsoon weather? <small>PhD project · Mehzooz Nizar</small> <span class="ai-proj-outputs"><span class="ai-out ai-out-poster">1 poster</span></span> </a> <a href="/projects/phd_ravi_shankar_nemani/" class="ai-reveal"> Machine Learning-Driven Background Error Covariances for Sub-km Data Assimilation <small>PhD project · Ravi Shankar Nemani</small> </a> <a href="/projects/phd_sambit_kumar_panda/" class="ai-reveal ai-proj-has-outputs"> Developing Artificial Intelligence Approaches to Enhance Representations of Turbulence in Atmospheric Models <small>PhD project · Sambit Kumar Panda</small> <span class="ai-proj-outputs"><span class="ai-out ai-out-poster">5 posters</span><span class="ai-out">2 papers</span><span class="ai-out">2 talks</span><span class="ai-out">2 data sets</span></span> </a> </div> <h2 class="ai-h" id="useful-links">Useful links</h2> <ul class="ai-links"> <li class="ai-reveal"> <a href="https://jshng-glasgow.github.io/Responsible-AI-Risk-Register/" target="_blank" rel="noopener">Responsible AI Risk Register</a> <span>A community-maintained register of risks, and resources for managing them, when using AI in research software engineering.</span> </li> <li class="ai-reveal"> <a href="https://www.reading.ac.uk/cqsd/artificial-intelligence" target="_blank" rel="noopener">GenAI in Teaching, Learning &amp; Assessment</a> <span>The University of Reading's hub for generative AI in education, with its policy position, guidance for staff and students, and a community of practice.</span> </li> <li class="ai-reveal"> <a href="https://metoffice.github.io/simulation-systems/FurtherDetails/ai.html" target="_blank" rel="noopener">AI Policy — Simulation Systems documentation</a> <span>The Met Office rules for contributing code written with generative AI tools to its simulation systems, including guardrails and how to attribute AI use.</span> </li> <li class="ai-reveal"> <a href="https://www.software.ac.uk/blog/hidden-figures-hidden-costs-reducing-footprint-your-ai-use" target="_blank" rel="noopener">Hidden Figures, Hidden Costs: Reducing the Footprint of Your AI Use</a> <span>An Institute for Research Software blog post by Kirsty Pringle (17 November 2026) on the hidden environmental costs of AI in research, with practical ways to cut them, from choosing smaller models, focused prompts and fresh threads to reusing pre-trained models, piloting on small samples, and measuring and reporting your footprint.</span> </li> <li class="ai-reveal"> <a href="https://libguides.reading.ac.uk/work_without_ai/home" target="_blank" rel="noopener">Choosing to work without AI (University of Reading Library guide)</a> <span>A University of Reading Library guide for students who want or need to limit their use of generative AI in some or all of their research and study. It explains what AI is and how chatbots work, and covers recognising AI, searching for information, referencing, and switching off AI tools.</span> </li> </ul> </div> </div> </div> <script>
+</style> <div class="afai"> <div class="afai-hero"> <canvas aria-hidden="true"></canvas> <h2>AI in weather and climate science</h2> <p> Machine learning is changing how we observe, model and predict the Earth system. This page collects upcoming workshops, conferences and news on AI for weather and climate, and the AFESP projects working in this area. </p> <div class="afai-stats"> <div class="afai-stat"> <b data-stat="upcoming">–</b><span>upcoming events</span> </div> <div class="afai-stat"> <b>8</b><span>news stories</span> </div> <div class="afai-stat"> <b>9</b><span>AFESP AI projects</span> </div> </div> <div class="afai-next" hidden=""></div> </div> <div class="afai-layout"> <aside class="afai-side" aria-label="AFESP conferences and workshops"> <h2 class="afai-h" id="afesp-events">AFESP conferences and workshops <span class="afai-count" data-count="afesp"></span> </h2> <ul class="afai-grid afai-afesp-upcoming"> <li class="afai-reveal" data-start="2025-11-04" data-end="2025-11-04" data-kind="Conference"> <div class="afai-card afai-card-afesp"> <div class="afai-top"> <span class="afai-date">4 Nov 2025</span> <span><span class="afai-tag">AFESP</span><span class="afai-kind">Conference</span> </span> </div> <div class="afai-title">AFESP Conference 2025</div> <div class="afai-meta">AFESP, with ECMWF, the Met Office and NCAS · Meadow Suite, Whiteknights Campus, University of Reading, RG6 6UR</div> <div class="afai-sum">The AFESP programme's 2025 conference.</div> </div> </li> <li class="afai-reveal" data-start="2026-11-02" data-end="2026-11-03" data-kind="Conference" data-past="1"> <div class="afai-card afai-card-afesp"> <div class="afai-top"> <span class="afai-date">2 Nov – 3 Nov 2026</span> <span><span class="afai-tag">AFESP</span><span class="afai-kind">Conference</span> </span> </div> <div class="afai-title">AFESP Conference 2026</div> <div class="afai-meta">AFESP, with ECMWF, the Met Office and NCAS · Henley Business School, Whiteknights Campus, University of Reading, RG6 6UD</div> <div class="afai-sum">Bringing together everyone in the AFESP programme, with keynote presenters, short talks from AFESP investigators and research scientists, PhD student poster sessions, and breakout sessions to shape future AFESP priorities.</div> </div> </li> </ul> <p class="afai-empty" data-empty="afesp" hidden="">No upcoming AFESP conferences or workshops at the moment.</p> <details class="afai-archive" hidden=""> <summary><span>Past AFESP conferences and workshops</span><span class="afai-year-count" data-count="afesp-past"></span></summary> <div class="afai-archive-years"></div> </details> </aside> <div class="afai-main"> <h2 class="afai-h" id="upcoming">Upcoming workshops &amp; conferences <span class="afai-count" data-count="upcoming"></span> </h2> <div class="afai-chips" role="group" aria-label="Filter events by type"> <button type="button" class="afai-chip active" data-kind="all">All</button> <button type="button" class="afai-chip" data-kind="Workshop">Workshops</button> <button type="button" class="afai-chip" data-kind="Conference">Conferences</button> <button type="button" class="afai-chip" data-kind="Webinar">Webinars &amp; seminars</button> </div> <ul class="afai-grid afai-upcoming"> <li class="afai-reveal" data-start="2027-01-10" data-end="2027-01-14" data-kind="Conference"> <a class="afai-card" href="https://annual.ametsoc.org/2027/program-events/conferences-and-symposia/26th-conference-on-artificial-intelligence-for-environmental-science/" target="_blank" rel="noopener"> <div class="afai-top"> <span class="afai-date">10 Jan – 14 Jan 2027</span> <span><span class="afai-kind">Conference</span> </span> </div> <div class="afai-title">26th Conference on Artificial Intelligence for Environmental Science</div> <div class="afai-meta">107th AMS Annual Meeting · Denver, CO, USA</div> <div class="afai-sum">AI for weather prediction, climate and subseasonal forecasting, satellite and radar data, data assimilation, disaster response and large language models in the weather sector.</div> </a> </li> <li class="afai-reveal" data-start="2027-01-26" data-end="2027-01-28" data-kind="Workshop"> <a class="afai-card" href="https://events.ecmwf.int/event/582/" target="_blank" rel="noopener"> <div class="afai-top"> <span class="afai-date">26 Jan – 28 Jan 2027</span> <span><span class="afai-kind">Workshop</span> </span> </div> <div class="afai-title">WeatherGenerator Community Hackathon</div> <div class="afai-meta">ECMWF and the WeatherGenerator project · Jena, Germany</div> <div class="afai-sum">Teams of two to five run and fine-tune the open-source WeatherGenerator model for their own applications, with a tutorial and mentor support. Free; rolling applications until places are filled.</div> </a> </li> <li class="afai-reveal" data-start="2027-02-04" data-end="2027-02-04" data-kind="Seminar"> <a class="afai-card" href="https://www.rmets.org/event/data-driven-climate-modelling-opportunities-and-challenges" target="_blank" rel="noopener"> <div class="afai-top"> <span class="afai-date">4 Feb 2027</span> <span><span class="afai-kind">Seminar</span> </span> </div> <div class="afai-title">Data-driven climate modelling: Opportunities and challenges</div> <div class="afai-meta">Royal Meteorological Society, West Midlands Local Centre · Royal Meteorological Society local centre meeting</div> <div class="afai-sum">A Royal Meteorological Society talk on the opportunities and challenges of data-driven (machine-learning) climate modelling.</div> </a> </li> <li class="afai-reveal" data-start="2027-02-15" data-end="2027-02-19" data-kind="Workshop"> <a class="afai-card" href="https://www.wcrp-esmo.org/activities/7th-systematic-error-workshop-2027" target="_blank" rel="noopener"> <div class="afai-top"> <span class="afai-date">15 Feb – 19 Feb 2027</span> <span><span class="afai-kind">Workshop</span> </span> </div> <div class="afai-title">7th WGNE Workshop on Systematic Errors in Weather and Earth System Models</div> <div class="afai-meta">WCRP Earth System Modelling and Observations (ESMO) and WGNE · IITM, Pune, India</div> <div class="afai-sum">Understanding and reducing systematic errors in physics-based and machine-learning-based weather and Earth system models, including explainability and AI/ML-assisted error attribution and intercomparison of AI and physics-based model outputs. The call for abstracts has closed.</div> </a> </li> <li class="afai-reveal" data-start="2027-02-17" data-end="2027-02-18" data-kind="Workshop"> <a class="afai-card" href="https://www.nat-esm.de/services/workshops-and-trainings/events/ws7_2027" target="_blank" rel="noopener"> <div class="afai-top"> <span class="afai-date">17 Feb – 18 Feb 2027</span> <span><span class="afai-kind">Workshop</span> </span> </div> <div class="afai-title">7th natESM Community Workshop</div> <div class="afai-meta">natESM (National Earth System Modelling Strategy, Germany) · Leipziger KUBUS, UFZ, Leipzig, Germany</div> <div class="afai-sum">Germany's Earth system modelling community workshop, including ICON-XPP model development and a talk on AI in weather and climate modelling by Peter Düben (ECMWF) with an interactive discussion. On site only.</div> </a> </li> <li class="afai-reveal" data-start="2027-02-22" data-end="2027-02-26" data-kind="Workshop"> <a class="afai-card" href="https://www.ihp.fr/en/events/ihp-school-artificial-intelligence-mathematicians-and-theoretical-physicists" target="_blank" rel="noopener"> <div class="afai-top"> <span class="afai-date">22 Feb – 26 Feb 2027</span> <span><span class="afai-kind">Workshop</span> </span> </div> <div class="afai-title">IHP School: Artificial Intelligence for Mathematicians and Theoretical Physicists</div> <div class="afai-meta">Institut Henri Poincaré (IHP) · Institut Henri Poincaré, Paris, France</div> <div class="afai-sum">A one-week school with lectures and hands-on labs for PhD students and early-career researchers in mathematics and theoretical physics who are new to AI, covering deep learning, generative AI and LLMs, AI-assisted research and agents, formal methods, and the wider aspects and limits of AI.</div> </a> </li> <li class="afai-reveal" data-start="2027-03-01" data-end="2027-03-05" data-kind="Workshop"> <a class="afai-card" href="https://elias-ai.eu/event/ellis-winter-school-2027-ai-ml-in-earth-system-science/" target="_blank" rel="noopener"> <div class="afai-top"> <span class="afai-date">1 Mar – 5 Mar 2027</span> <span><span class="afai-kind">Workshop</span> </span> </div> <div class="afai-title">ELLIS Winter School 2027: AI &amp; ML in Earth System Science</div> <div class="afai-meta">AI4PEX and ELIAS Horizon Europe projects and the ELLIS Unit Jena · Friedrich Schiller University Jena, Germany</div> <div class="afai-sum">A hands-on winter school on AI and machine learning for the land, ocean, atmosphere and biosphere, from foundation models and generative and agentic AI to trustworthy AI, with keynotes from Zhijing Jin, Tapio Schneider, Konstantin Klemmer and Peter Dueben. Fee €400; applications close 15 November 2026.</div> </a> </li> <li class="afai-reveal" data-start="2027-03-01" data-end="2027-03-03" data-kind="Workshop"> <a class="afai-card" href="https://events.ecmwf.int/event/591/" target="_blank" rel="noopener"> <div class="afai-top"> <span class="afai-date">1 Mar – 3 Mar 2027</span> <span><span class="afai-kind">Workshop</span> </span> </div> <div class="afai-title">Machine Learning pilot project all-hands meeting</div> <div class="afai-meta">ECMWF · See event page</div> <div class="afai-sum">An ECMWF meeting of its machine learning pilot project; participation may be limited to project members.</div> </a> </li> <li class="afai-reveal" data-start="2027-03-09" data-end="2027-03-11" data-kind="Workshop"> <a class="afai-card" href="https://zhongwei-zhang.github.io/Workshop_Heidelberg_2027/" target="_blank" rel="noopener"> <div class="afai-top"> <span class="afai-date">9 Mar – 11 Mar 2027</span> <span><span class="afai-kind">Workshop</span> </span> </div> <div class="afai-title">Statistics and AI for weather and climate science</div> <div class="afai-meta">KIT and University of Marburg · Heidelberg Academy of Sciences and Humanities, Germany</div> <div class="afai-sum">AI forecasts of extremes, dependence and physical consistency, uncertainty quantification, and AI versus physics-based models. Apply by 23 November 2026.</div> </a> </li> <li class="afai-reveal" data-start="2027-03-10" data-end="2027-03-10" data-kind="Workshop"> <a class="afai-card" href="https://www.rmets.org/event/masterclass-ensemble-forecasting-chaos-ai" target="_blank" rel="noopener"> <div class="afai-top"> <span class="afai-date">10 Mar 2027</span> <span><span class="afai-kind">Workshop</span> </span> </div> <div class="afai-title">RMetS Masterclass: Ensemble Forecasting: From Chaos to AI</div> <div class="afai-meta">Royal Meteorological Society · Royal Meteorological Society masterclass</div> <div class="afai-sum">A Royal Meteorological Society masterclass on ensemble forecasting, from chaos theory to AI-based ensembles.</div> </a> </li> <li class="afai-reveal" data-start="2027-04-04" data-end="2027-04-09" data-kind="Conference"> <a class="afai-card" href="https://meetingorganizer.copernicus.org/EGU27/sessionprogramme/5218" target="_blank" rel="noopener"> <div class="afai-top"> <span class="afai-date">4 Apr – 9 Apr 2027</span> <span><span class="afai-kind">Conference</span> </span> </div> <div class="afai-title">EGU General Assembly 2027</div> <div class="afai-meta">European Geosciences Union · Vienna, Austria and online</div> <div class="afai-sum">Europe's largest geoscience meeting, with sessions on machine learning and AI across the atmospheric, ocean, hydrology and Earth system science programmes.</div> </a> </li> <li class="afai-reveal" data-start="2027-04-14" data-end="2027-04-14" data-kind="Seminar"> <a class="afai-card" href="https://www.rmets.org/event/how-ai-transforming-our-understanding-and-prediction-weather-and-climate" target="_blank" rel="noopener"> <div class="afai-top"> <span class="afai-date">14 Apr 2027</span> <span><span class="afai-kind">Seminar</span> </span> </div> <div class="afai-title">How is AI Transforming Our Understanding and Prediction of Weather and Climate?</div> <div class="afai-meta">Royal Meteorological Society · Royal Meteorological Society national meeting</div> <div class="afai-sum">A Royal Meteorological Society national meeting on how AI is changing the understanding and prediction of weather and climate.</div> </a> </li> <li class="afai-reveal" data-start="2027-04-22" data-end="2027-04-22" data-kind="Workshop"> <a class="afai-card" href="https://climateainordics.com/events/2027-nordic-workshop" target="_blank" rel="noopener"> <div class="afai-top"> <span class="afai-date">22 Apr 2027</span> <span><span class="afai-kind">Workshop</span> </span> </div> <div class="afai-title">3rd Nordic Workshop on AI for Climate</div> <div class="afai-meta">Climate AI Nordics · Oslo, Norway</div> <div class="afai-sum">A one-day, in-person workshop with keynotes, oral presentations and a poster session on AI for climate, from Earth observation and multimodal modelling to mitigation, adaptation and sustainable AI. Registration has not opened yet.</div> </a> </li> <li class="afai-reveal" data-start="2027-05-25" data-end="2027-05-27" data-kind="Conference"> <a class="afai-card" href="https://www.wemcouncil.org/wp/icem2027-about/" target="_blank" rel="noopener"> <div class="afai-top"> <span class="afai-date">25 May – 27 May 2027</span> <span><span class="afai-kind">Conference</span> </span> </div> <div class="afai-title">ICEM 2027: The Smart Energy System: Weather, Climate and AI</div> <div class="afai-meta">World Energy &amp; Meteorology Council · Galzignano Terme, Padova, Italy</div> <div class="afai-sum">How weather and climate information and AI support smarter, more resilient energy systems, from forecasting and trading to planning and risk.</div> </a> </li> <li class="afai-reveal" data-start="2027-06-14" data-end="2027-06-16" data-kind="Conference"> <a class="afai-card" href="https://ml4eo.org/call-for-abstracts/" target="_blank" rel="noopener"> <div class="afai-top"> <span class="afai-date">14 Jun – 16 Jun 2027</span> <span><span class="afai-kind">Conference</span> </span> </div> <div class="afai-title">ML4EO: Machine Learning for Earth Observation</div> <div class="afai-meta">ML4EO · To be confirmed</div> <div class="afai-sum">AI and machine learning for Earth observation, remote sensing and environmental monitoring. Abstracts due 8 February 2027.</div> </a> </li> </ul> <p class="afai-empty" data-empty="upcoming" hidden="">No upcoming events listed yet.</p> <h2 class="afai-h" id="news">News</h2> <ul class="afai-news"> <li class="afai-reveal"> <span class="afai-ndate">9 December 2026</span> <a class="afai-ntitle" href="https://www.nature.com/articles/s41612-026-01610-6" target="_blank" rel="noopener">High-resolution large ensemble for extreme precipitation forecasting with multiple AI weather models</a> <span class="afai-nsrc">npj Climate and Atmospheric Science</span> <p>Presents a framework that uses several AI weather models to generate high-resolution large ensembles for extreme precipitation over the western United States, at far lower cost than conventional ensembles. It outperformed traditional approaches on some measures but under-represented uncertainty relative to actual forecast errors.</p> </li> <li class="afai-reveal"> <span class="afai-ndate">4 December 2026</span> <a class="afai-ntitle" href="https://wmo.int/media/news/artificial-intelligence-better-weather-climate-and-water-services-wmos-contribution-and-regional" target="_blank" rel="noopener">Artificial intelligence for better weather, climate and water services: WMO's contribution and regional perspectives</a> <span class="afai-nsrc">WMO</span> <p>WMO's Regional Office for Europe sets out how AI is changing weather, climate and water services, with regional initiatives, national applications and lessons for adopting AI responsibly across Region VI (Europe).</p> </li> <li class="afai-reveal"> <span class="afai-ndate">4 December 2026</span> <a class="afai-ntitle" href="https://yaleclimateconnections.org/2026/12/ai-is-transforming-weather-forecasting-but-observation-gaps-could-undermine-its-potential/" target="_blank" rel="noopener">AI is transforming weather forecasting. But observation gaps could undermine its potential</a> <span class="afai-nsrc">Yale Climate Connections</span> <p>Argues that the accuracy of any forecast model, AI or physics-based, is ultimately limited by the quality, quantity and timeliness of the observations that feed it, so shrinking observing networks could undermine the gains from AI weather models.</p> </li> <li class="afai-reveal"> <span class="afai-ndate">2 December 2026</span> <a class="afai-ntitle" href="https://www.scmp.com/news/china/science/article/3376493/how-ai-weather-forecasting-helping-chinas-data-centres-cut-electricity-costs" target="_blank" rel="noopener">How AI weather forecasting is helping China's data centres cut electricity costs</a> <span class="afai-nsrc">South China Morning Post</span> <p>Envision's Tianji AI weather foundation model forecasts up to 45 days ahead at 5 km and 10-minute resolution, and has led ECMWF's AI Weather Quest for sub-seasonal forecasts over several consecutive rounds.</p> </li> <li class="afai-reveal"> <span class="afai-ndate">1 December 2026</span> <a class="afai-ntitle" href="https://arxiv.org/abs/2607.05100" target="_blank" rel="noopener">ECMWF launches AIFS-SUBS, its first machine-learning sub-seasonal forecasts</a> <span class="afai-nsrc">ECMWF</span> <p>Experimental sub-seasonal forecasts from the AIFS framework (101 members, daily to day 46) are now available as charts in ecCharts and OpenCharts. Skill for surface variables is about the same as IFS, with better MJO-related tropical precipitation out to week 4, at roughly 200 times less energy at inference. ECMWF advises using it alongside IFS, not instead of it.</p> </li> <li class="afai-reveal"> <span class="afai-ndate">23 November 2026</span> <a class="afai-ntitle" href="https://wmo.int/media/project-update/aim-scale-and-partners-expand-ai-weather-forecasting-training-strengthen-national-weather-services" target="_blank" rel="noopener">AIM for Scale and partners expand AI weather forecasting training to strengthen national weather services for farmers</a> <span class="afai-nsrc">WMO</span> <p>Officials from 15 countries spent a week in Abu Dhabi learning to test, run and adopt advanced AI weather models for forecasts aimed at small-scale farmers. The programme, up from six countries in 2025, aims to reach 30 nations by 2027, with each delegation leaving with a basic working agricultural weather service.</p> </li> <li class="afai-reveal"> <span class="afai-ndate">20 November 2026</span> <a class="afai-ntitle" href="https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120" target="_blank" rel="noopener">New approach enables physically consistent AI models of chaotic systems</a> <span class="afai-nsrc">MIT News</span> <p>Sunbochen Tang, Navid Azizan and Themistoklis Sapsis (PNAS) add a learned energy-like function and enforce energy dissipation as a hard constraint, keeping AI models of weather, climate and turbulence within realistic bounds over long runs without suppressing their chaotic behaviour.</p> </li> <li class="afai-reveal"> <span class="afai-ndate">19 November 2026</span> <a class="afai-ntitle" href="https://www.ecmwf.int/en/about/media-centre/news/2026/forecast-box-piloting-portable-solution-running-ai-weather-forecasts" target="_blank" rel="noopener">Forecast-in-a-Box – piloting a portable solution for running AI weather forecasts</a> <span class="afai-nsrc">ECMWF</span> <p>ECMWF, MET Norway and Malawi's DCCMS are testing Forecast-in-a-Box, which lets national weather services produce AI forecasts on their own local infrastructure. The Malawi pilot uses a variant of MET Norway's Bris model tuned for Africa to improve early warnings for droughts, floods and cyclones, with more African countries and Destination Earth users to follow in 2027.</p> </li> </ul> <h2 class="afai-h" id="afesp-ai">AI in AFESP</h2> <p>AFESP-funded projects that use or develop AI and machine learning:</p> <div class="afai-proj"> <a href="/projects/1_project/" class="afai-reveal"> The ECWMF Land Surface Hydrology Foundation model (ECFoundLand) <small>Five-year projects</small> </a> <a href="/projects/phd_fernanda_pino_delgado/" class="afai-reveal afai-proj-has-outputs"> Understanding Sub-Seasonal Extremes in Semi-Arid Transition Zones: Using Machine-Learning to Enhance Predictability Signals for Early Action Decision-Making [STEP-AHEAD] <small>PhD project · Fernanda Pino Delgado</small> <span class="afai-proj-outputs"><span class="afai-out afai-out-poster">1 poster</span></span> </a> <a href="/projects/phd_jesse_gilbert/" class="afai-reveal afai-proj-has-outputs"> Large ensembles of machine learning forecasts for advanced nonlinear filters in atmospheric data assimilation <small>PhD project · Jesse Gilbert</small> <span class="afai-proj-outputs"><span class="afai-out afai-out-poster">1 poster</span></span> </a> <a href="/projects/phd_karan_ruparell/" class="afai-reveal afai-proj-has-outputs"> Improving river streamflow forecasts using deep learning techniques <small>PhD project · Karan Ruparell</small> <span class="afai-proj-outputs"><span class="afai-out afai-out-poster">2 posters</span><span class="afai-out">5 papers</span><span class="afai-out">4 talks</span></span> </a> <a href="/projects/phd_leong_wang_chung/" class="afai-reveal"> Improving subseasonal-to-seasonal forecasts in the tropics using AI <small>PhD project · Leong Wang Chung</small> </a> <a href="/projects/phd_marco_burderi/" class="afai-reveal"> Utilising AI emulators for subseasonal-to-seasonal forecasting: exploring sources of skill and hybrid forecasting approaches <small>PhD project · Marco Burderi</small> </a> <a href="/projects/phd_mehzooz_nizar/" class="afai-reveal afai-proj-has-outputs"> How skilful are AI-based forecasts of monsoon weather? <small>PhD project · Mehzooz Nizar</small> <span class="afai-proj-outputs"><span class="afai-out afai-out-poster">1 poster</span></span> </a> <a href="/projects/phd_ravi_shankar_nemani/" class="afai-reveal"> Machine Learning-Driven Background Error Covariances for Sub-km Data Assimilation <small>PhD project · Ravi Shankar Nemani</small> </a> <a href="/projects/phd_sambit_kumar_panda/" class="afai-reveal afai-proj-has-outputs"> Developing Artificial Intelligence Approaches to Enhance Representations of Turbulence in Atmospheric Models <small>PhD project · Sambit Kumar Panda</small> <span class="afai-proj-outputs"><span class="afai-out afai-out-poster">5 posters</span><span class="afai-out">2 papers</span><span class="afai-out">2 talks</span><span class="afai-out">2 data sets</span></span> </a> </div> <h2 class="afai-h" id="useful-links">Useful links</h2> <ul class="afai-links"> <li class="afai-reveal"> <a href="https://jshng-glasgow.github.io/Responsible-AI-Risk-Register/" target="_blank" rel="noopener">Responsible AI Risk Register</a> <span>A community-maintained register of risks, and resources for managing them, when using AI in research software engineering.</span> </li> <li class="afai-reveal"> <a href="https://www.reading.ac.uk/cqsd/artificial-intelligence" target="_blank" rel="noopener">GenAI in Teaching, Learning &amp; Assessment</a> <span>The University of Reading's hub for generative AI in education, with its policy position, guidance for staff and students, and a community of practice.</span> </li> <li class="afai-reveal"> <a href="https://metoffice.github.io/simulation-systems/FurtherDetails/ai.html" target="_blank" rel="noopener">AI Policy — Simulation Systems documentation</a> <span>The Met Office rules for contributing code written with generative AI tools to its simulation systems, including guardrails and how to attribute AI use.</span> </li> <li class="afai-reveal"> <a href="https://www.software.ac.uk/blog/hidden-figures-hidden-costs-reducing-footprint-your-ai-use" target="_blank" rel="noopener">Hidden Figures, Hidden Costs: Reducing the Footprint of Your AI Use</a> <span>An Institute for Research Software blog post by Kirsty Pringle (17 November 2026) on the hidden environmental costs of AI in research, with practical ways to cut them, from choosing smaller models, focused prompts and fresh threads to reusing pre-trained models, piloting on small samples, and measuring and reporting your footprint.</span> </li> <li class="afai-reveal"> <a href="https://libguides.reading.ac.uk/work_without_ai/home" target="_blank" rel="noopener">Choosing to work without AI (University of Reading Library guide)</a> <span>A University of Reading Library guide for students who want or need to limit their use of generative AI in some or all of their research and study. It explains what AI is and how chatbots work, and covers recognising AI, searching for information, referencing, and switching off AI tools.</span> </li> </ul> </div> </div> </div> <script>
   document.addEventListener("DOMContentLoaded", () => {
-    const root = document.querySelector(".ai");
+    const root = document.querySelector(".afai");
     if (!root) return;
-    const upcoming = root.querySelector(".ai-upcoming");
+    const upcoming = root.querySelector(".afai-upcoming");
     const today = new Date();
     today.setHours(0, 0, 0, 0);
     const day = 86400000;
@@ -535,8 +535,8 @@
 
     // AFESP conferences and workshops: finished ones go into the collapsible "Past AFESP conferences and workshops" archive, grouped into
     // collapsible years (newest first; only the newest year starts open).
-    const afesp = root.querySelector(".ai-afesp-upcoming");
-    const archive = root.querySelector(".ai-archive");
+    const afesp = root.querySelector(".afai-afesp-upcoming");
+    const archive = root.querySelector(".afai-archive");
     const pastAfesp = Array.from(afesp.children).filter((li) => li.dataset.past === "1" || parse(li.dataset.end) < today);
     if (pastAfesp.length) {
       const byYear = new Map();
@@ -547,19 +547,19 @@
           if (!byYear.has(y)) byYear.set(y, []);
           byYear.get(y).push(li);
         });
-      const years = archive.querySelector(".ai-archive-years");
+      const years = archive.querySelector(".afai-archive-years");
       Array.from(byYear.keys())
         .sort((a, b) => Number(b) - Number(a))
         .forEach((y, i) => {
           const det = document.createElement("details");
-          det.className = "ai-year-group";
+          det.className = "afai-year-group";
           det.open = i === 0;
           const sum = document.createElement("summary");
-          sum.innerHTML = `<span class="ai-year-label"></span><span class="ai-year-count"></span>`;
-          sum.querySelector(".ai-year-label").textContent = y;
-          sum.querySelector(".ai-year-count").textContent = byYear.get(y).length;
+          sum.innerHTML = `<span class="afai-year-label"></span><span class="afai-year-count"></span>`;
+          sum.querySelector(".afai-year-label").textContent = y;
+          sum.querySelector(".afai-year-count").textContent = byYear.get(y).length;
           const ul = document.createElement("ul");
-          ul.className = "ai-grid ai-past";
+          ul.className = "afai-grid afai-past";
           byYear.get(y).forEach((li) => ul.appendChild(li));
           det.append(sum, ul);
           years.appendChild(det);
@@ -577,7 +577,7 @@
       const start = parse(li.dataset.start);
       const days = Math.round((start - today) / day);
       const badge = document.createElement("span");
-      badge.className = "ai-soon";
+      badge.className = "afai-soon";
       if (days <= 0) {
         badge.textContent = "Happening now";
         badge.classList.add("now");
@@ -588,7 +588,7 @@
       } else {
         badge.textContent = `In ${Math.round(days / 30)} months`;
       }
-      li.querySelector(".ai-card").appendChild(badge);
+      li.querySelector(".afai-card").appendChild(badge);
       if (!next) next = { li, days };
     });
 
@@ -615,9 +615,9 @@
       requestAnimationFrame(step);
     }
     if (next) {
-      const box = root.querySelector(".ai-next");
-      const title = next.li.querySelector(".ai-title").textContent;
-      const link = next.li.querySelector("a.ai-card");
+      const box = root.querySelector(".afai-next");
+      const title = next.li.querySelector(".afai-title").textContent;
+      const link = next.li.querySelector("a.afai-card");
       const when = next.days <= 0 ? "happening now" : next.days === 1 ? "tomorrow" : `in ${next.days} days`;
       // Events without a url have no link; show the title as plain text.
       box.innerHTML = link ? `Next up, ${when}: <a></a>` : `Next up, ${when}: <b></b>`;
@@ -634,11 +634,11 @@
     }
 
     // Filter chips (apply to the upcoming events).
-    root.querySelectorAll(".ai-chip").forEach((chip) =>
+    root.querySelectorAll(".afai-chip").forEach((chip) =>
       chip.addEventListener("click", () => {
-        root.querySelectorAll(".ai-chip").forEach((c) => c.classList.toggle("active", c === chip));
+        root.querySelectorAll(".afai-chip").forEach((c) => c.classList.toggle("active", c === chip));
         const kind = chip.dataset.kind;
-        root.querySelectorAll(".ai-upcoming > li").forEach((li) => {
+        root.querySelectorAll(".afai-upcoming > li").forEach((li) => {
           const k = li.dataset.kind;
           li.hidden = !(kind === "all" || k === kind || (kind === "Webinar" && k === "Seminar"));
         });
@@ -647,7 +647,7 @@
     );
 
     // Fade cards in as they scroll into view.
-    const reveal = root.querySelectorAll(".ai-reveal");
+    const reveal = root.querySelectorAll(".afai-reveal");
     if (reduce || !("IntersectionObserver" in window)) {
       reveal.forEach((el) => el.classList.add("shown"));
     } else {
@@ -665,7 +665,7 @@
     }
 
     // A slowly drifting network of nodes in the banner.
-    const canvas = root.querySelector(".ai-hero canvas");
+    const canvas = root.querySelector(".afai-hero canvas");
     const ctx = canvas.getContext && canvas.getContext("2d");
     if (!ctx) return;
     let w, h, nodes;

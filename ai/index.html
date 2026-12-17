@@ -254,6 +254,32 @@
   .ai .ai-main > h2.ai-h:first-child {
     margin-top: 1.5rem;
   }
+  /* On wide screens: upcoming AFESP conferences and workshops on the left, the past archive on the right. */
+  @media (min-width: 992px) {
+    .ai-side {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      /* Three content rows on the left, then a filler row that takes up any extra height of the right column. */
+      grid-template-rows: auto auto auto 1fr;
+      column-gap: 2rem;
+      align-items: start;
+    }
+    .ai-side > h2.ai-h,
+    .ai-side > .ai-afesp-upcoming,
+    .ai-side > .ai-empty {
+      grid-column: 1;
+    }
+    .ai-side > .ai-archive {
+      grid-column: 2;
+      grid-row: 1 / -1;
+      margin-top: 0.9rem;
+      padding-left: 1.5rem;
+      border-left: 1px solid rgba(31, 157, 85, 0.3);
+    }
+    .ai-side > .ai-afesp-upcoming {
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    }
+  }
   /* Past AFESP conferences and workshops: the year blocks sit side by side too, wrapping when there is no room. */
   .ai-side .ai-archive-years {
     display: flex;

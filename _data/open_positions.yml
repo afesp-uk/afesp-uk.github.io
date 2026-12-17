@@ -80,26 +80,6 @@
   body: |
     A postdoctoral fellowship for researchers in climate-related fields such as palaeoclimate, glaciology and geochemistry. Open to recent PhDs and 2027 degree candidates. You'll need a research statement, CV, a one-page faculty endorsement and three reference letters.
 
-- title: Brian J. and H. Catherine W. Skinner Postdoctoral Fellowship
-  organisation: Yale University, Department of Earth & Planetary Sciences, USA
-  advertised: 2026-10-30
-  closes: 31 December 2026 (check the advert)
-  closes_on: 2026-12-31
-  details: $75,000 per year plus $7,000 per year research funds · 1 year, renewable for up to 2 more · New Haven, CT
-  url: https://apply.interfolio.com/192823
-  body: |
-    A postdoctoral fellowship open across Earth and planetary science, for PhDs within the last three years or 2027 degree candidates. You'll need a cover letter, CV, a 2–3 page research statement, three reference letters and a faculty sponsor letter.
-
-- title: "PhD studentship: foraminifera palaeoproxy calibrations for glacial–interglacial timescales"
-  organisation: University of St Andrews and University of Stirling (NERC IAPETUS2)
-  advertised: 2026-10-28
-  closes: 5 January 2027 (non-UK applicants must register interest by 7 December 2026)
-  closes_on: 2027-01-05
-  details: Fully funded for UK and international applicants · Starts October 2027 · St Andrews
-  url: https://iapetus.ac.uk/studentships/development-of-foraminifera-palaeoproxy-calibrations-for-application-over-glacial-interglacial-time-scales/
-  body: |
-    Develop calibrations for foraminifera-based palaeoproxies so they can be applied across glacial and interglacial timescales. Supervised by Dr Nicola Allison (St Andrews) and Dr Clare Bird (Stirling). This is mainly geochemistry, with a palaeoclimate application.
-
 - title: "PhD studentship: using next-generation ocean observations and machine learning to transform mixed layer depth predictions"
   organisation: University of Exeter, with Plymouth Marine Laboratory (NERC GW4+ Doctoral Training Partnership)
   advertised: 2026-11-17
@@ -147,17 +127,6 @@
   url: https://www.colgate.edu/academics/departments-programs/department-earth-environmental-geosciences/faculty-position
   body: |
     Colgate's Department of Earth & Environmental Geosciences seeks an assistant professor in paleoclimate who will build an externally funded research programme involving undergraduates and teach department courses, the Liberal Arts Core Curriculum and field courses in central New York. Apply with a cover letter, CV, the names of three references, and teaching and research statements.
-
-- title: "Scientist: In-situ observations for atmospheric composition and numerical weather prediction (VN26-088)"
-  organisation: European Centre for Medium-Range Weather Forecasts (ECMWF)
-  advertised: 2026-11-20
-  advertised_label: Open now
-  closes: 13 December 2026
-  closes_on: 2026-12-13
-  details: Reading, UK or Bonn, Germany · 3 years · Grade A2 · Net annual basic salary GBP 78,217 (Reading) or EUR 93,956 (Bonn)
-  url: https://jobs.ecmwf.int/Job/JobDetail?JobId=10447
-  body: |
-    Improve how surface, aircraft and balloon observations feed into ECMWF's weather and atmospheric composition forecasts: evaluating observation quality, developing assimilation methods (including machine learning), and moving promising new data, such as greenhouse gas measurements, from research into operations under the JOHN and IM4CA projects.
 
 - title: Fully funded PhD studentship with a Met Office CASE award in S2S prediction and AI
   organisation: University of Hertfordshire, with the Met Office, UK
@@ -230,16 +199,6 @@
 
     **Key dates:** information webinar 16 December 2026 (13:00 GMT); applications close 11 January 2027 (16:00 GMT); online interviews by 15 February 2027. Apply via [Crocus: how to apply](https://crocus-dla.ac.uk/how-to-apply/). Contact <a href="mailto:r.k.schiemann@reading.ac.uk">r.k.schiemann@reading.ac.uk</a> or <a href="mailto:crocus-dla@reading.ac.uk">crocus-dla@reading.ac.uk</a>.
 
-- title: Postdoc in Cirrus Modelling
-  organisation: Sorbonne Université / CNRS, LATMOS (UMR8190), France
-  advertised: 2026-11-25
-  closes: 16 December 2026, 23:59
-  closes_on: 2026-12-16
-  details: 12-month fixed-term contract · Start 1 February 2027 · Paris · Reference UMR8190-LOUMAR-005
-  url: https://emploi.cnrs.fr/Offres/CDD/UMR8190-LOUMAR-005/Default.aspx
-  body: |
-    Use numerical atmospheric models to study how natural and human-made ice-nucleating particles affect the formation, evolution and radiative effects of cirrus clouds, including whether these processes could support a climate intervention strategy.
-
 - title: Full Professorship (W3) in Computational Methods in Atmospheric Science
   organisation: Karlsruhe Institute of Technology (KIT), jointly with the Heidelberg Institute for Theoretical Studies (HITS), Germany
   advertised: 2026-11-27
@@ -280,16 +239,6 @@
   body: |
     Research on atmospheric gravity waves and their effects on the atmosphere, weather and climate, including whether they can give advance warning of tropical cyclone intensification.
 
-- title: Project Researcher and Postdoctoral Researcher in AI Weather Prediction
-  organisation: Japan Agency for Marine-Earth Science and Technology (JAMSTEC), Japan
-  advertised: 2026-11-30
-  closes: 13 December 2026 (may be extended)
-  closes_on: 2026-12-13
-  details: Yokohama Institute for Earth Sciences · First contract 1 April 2027 – 31 March 2028, renewable (to 2032 for Project Researcher, 2030 for Postdoc)
-  url: https://jrecin.jst.go.jp/seek/SeekJorDetail?id=D126111894&ln=1
-  body: |
-    Develop AI-based weather prediction models to help optimise weather interventions, such as cloud seeding, aimed at reducing heavy-rainfall damage, including an AI decision-support system and AI agents for prediction, evaluation of intervention effects and scenario analysis.
-
 - title: Postdoc in Greenhouse Gas Fluxes of the Amazon–Cerrado Transition
   organisation: Max Planck Institute for Biogeochemistry (MPI-BGC), Germany
   advertised: 2026-12-01
@@ -329,26 +278,6 @@
   url: https://jobs.helsinki.fi/job/Helsinki-Postdoctoral-Researcher%2C-Atmoshperic-Science/1379066657/
   body: |
     In the dynamic meteorology group, develop an ensemble-based forecast tool that shows the strength of extratropical cyclones, plus diagnostic tools for cyclone impacts, as part of the R2O STORMS project.
-
-- title: Postdoc in Climate Risk Assessment
-  organisation: Polytechnic University of Catalonia (UPC), Department of Civil and Environmental Engineering, Spain
-  advertised: 2026-12-04
-  closes: 14 December 2026, 23:00 (Madrid time)
-  closes_on: 2026-12-14
-  details: Temporary, full-time · €37,316.64 gross a year · Start 1 February 2027 · Barcelona
-  url: https://euraxess.ec.europa.eu/jobs/485334
-  body: |
-    Assess how climate-related hazards, including floods, ground movements along transport infrastructure and droughts affecting water management, impact people and systems, processing data and applying risk assessment models to transport and water systems.
-
-- title: Postdoctoral Researcher in Spaceborne Doppler Radar
-  organisation: McGill University, Department of Atmospheric and Oceanic Sciences (Connected Weather group), Canada
-  advertised: 2026-12-01
-  closes: 14 December 2026
-  closes_on: 2026-12-14
-  details: 1 February 2027 – 31 January 2028 · CAD 60,000 a year · Montreal
-  url: https://mcgill.wd3.myworkdayjobs.com/McGill_Careers/job/Burnside-Hall/Post-doctoral-Researcher_JR0000083584
-  body: |
-    Research on spaceborne Doppler radar for cloud and precipitation dynamics and microphysics, building on EarthCARE and the upcoming WIVERN mission, including Doppler velocity algorithms and data products for convective systems.
 
 - title: Postdoctoral Associate in Hurricane Forecast Modelling (HAFS)
   organisation: University of Miami, Cooperative Institute for Marine and Atmospheric Studies (CIMAS), with NOAA's Hurricane Research Division, USA

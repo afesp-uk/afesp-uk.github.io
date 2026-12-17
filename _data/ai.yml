@@ -29,23 +29,6 @@ events:
     summary: The AFESP programme's 2025 conference.
     afesp: true
 
-  - title: AGU26 Annual Meeting
-    organiser: American Geophysical Union
-    kind: Conference
-    start: 2026-12-07
-    end: 2026-12-11
-    location: San Francisco, CA, USA
-    summary: The largest Earth and space science meeting of the year, with many sessions on AI and machine learning for weather, climate and the Earth system.
-    url: https://www.agu.org/annual-meeting
-
-  - title: "Tackling Climate Change with Machine Learning: Fostering Ground-Up Innovation in AI and Climate"
-    organiser: Climate Change AI at NeurIPS 2026
-    kind: Workshop
-    start: 2026-12-11
-    location: Sydney, Australia
-    summary: How machine learning can support climate change mitigation, adaptation and climate science. Part of NeurIPS 2026 (6–12 December).
-    url: https://www.climatechange.ai/events/neurips2026
-
   - title: 26th Conference on Artificial Intelligence for Environmental Science
     organiser: 107th AMS Annual Meeting
     kind: Conference
@@ -159,14 +142,6 @@ events:
     summary: A one-day, in-person workshop with keynotes, oral presentations and a poster session on AI for climate, from Earth observation and multimodal modelling to mitigation, adaptation and sustainable AI. Registration has not opened yet.
     url: https://climateainordics.com/events/2027-nordic-workshop
 
-  - title: "NeurIPS 2026 Workshop: Tackling Climate Change with Machine Learning"
-    organiser: Climate Change AI
-    kind: Workshop
-    start: 2026-12-11
-    location: Sydney, Australia, and live-streamed
-    summary: Climate Change AI's annual workshop at NeurIPS on machine learning for climate change mitigation, adaptation and climate science, held in person in Sydney and live-streamed for remote viewers.
-    url: https://www.climatechange.ai/events/neurips2026
-
   - title: 7th natESM Community Workshop
     organiser: natESM (National Earth System Modelling Strategy, Germany)
     kind: Workshop
@@ -184,14 +159,6 @@ events:
     location: See event page
     summary: An ECMWF meeting of its machine learning pilot project; participation may be limited to project members.
     url: https://events.ecmwf.int/event/591/
-
-  - title: "REO-2: 2nd Workshop on Advances in Representation Learning for Earth Observation"
-    organiser: NeurIPS 2026 workshop
-    kind: Workshop
-    start: 2026-12-12
-    location: Sorbonne, Paris, France
-    summary: Representation learning and foundation models for Earth observation data, bringing together machine learning, computer vision and Earth science researchers.
-    url: https://neurips.cc/virtual/2026/workshop/137637
 
 news:
   - date: 2026-11-12

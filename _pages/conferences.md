@@ -520,9 +520,6 @@ nav_order: 6
 
 <!-- Items whose name starts with "AFESP" are highlighted as AFESP's own events. An item without a link is shown as a plain card. -->
 
-- [**AGU26 Annual Meeting (7-11 Dec, 2026; San Francisco, CA, USA):**](https://www.agu.org/annual-meeting)<br>
-  The largest Earth and space science meeting of the year, with many sessions on weather, climate and the Earth system, including AI and machine learning.
-- [**RMetS: National Environmental Monitoring Conference 2026 (14 Dec, 2026):**](https://www.rmets.org/event/national-environmental-monitoring-conference-2026)
 - [**107th AMS Annual Meeting (10-14 Jan, 2027; Colorado Convention Center, Denver, USA, and online):**](https://annual.ametsoc.org/2027/about/)<br>
   The American Meteorological Society's annual meeting, including the 26th Conference on Artificial Intelligence for Environmental Science.
 - [**Low Carbon Agriculture 2027: Developing Business Aware Academics exhibition stand for early-career researchers and PhD students (20-21 Jan, 2027; Birmingham NEC):**](https://business-aware-academics.org/news/low-carbon-agriculture-exhibition-experience/)<br>
@@ -545,12 +542,6 @@ nav_order: 6
 
 ## Upcoming workshops
 
-- [**NeurIPS 2026 Workshop: Tackling Climate Change with Machine Learning (11 Dec, 2026; Sydney, Australia, and live-streamed):**](https://www.climatechange.ai/events/neurips2026)<br>
-  Climate Change AI's annual workshop at NeurIPS 2026, on machine learning for climate change mitigation, adaptation and climate science. Held in person in Sydney and live-streamed for remote viewers; submissions have closed.
-- [**REO-2: 2nd Workshop on Advances in Representation Learning for Earth Observation (12 Dec, 2026; Sorbonne, Paris, France):**](https://neurips.cc/virtual/2026/workshop/137637)<br>
-  A NeurIPS 2026 workshop on representation learning and foundation models for Earth observation data, bringing together machine learning, computer vision and Earth science researchers. Organised by Ioannis Pitsiorlas, Georgios Tzokas, George Arvanitakis and Marios Kountouris.
-- [**2026 International Workshop on Interbasin Interaction, its Impacts on Predictability, and Related Climate Phenomena (15-16 Dec, 2026; Yokohama, Japan):**](https://www.jamstec.go.jp/j/pr-event/tbi2026/)<br>
-  A JAMSTEC workshop, listed by CLIVAR, on interactions between ocean basins and their effects on climate predictability and related phenomena.
 - [**CLIVAR CMIP7 Hackathon (6-8 Jan, 2027; Boulder, Taipei and Tokyo, in person):**](https://ncar.github.io/CMIP7_hackathon_2027/#about)<br>
   A CLIVAR/WCRP hackathon for hands-on analysis of the new CMIP7 climate model data, run at three hubs in parallel.
 - [**C3S User Engagement Workshop Ireland 2027 (26 Jan, 2027; Dublin, Ireland):**](https://events.ecmwf.int/event/590/)<br>
@@ -584,8 +575,6 @@ nav_order: 6
 
 ## Upcoming talks and seminars
 
-- [**RMetS: Art and the Atmosphere: How the Impressionists captured the modifications of clouds (15 Dec, 2026):**](https://www.rmets.org/event/art-and-atmosphere-how-impressionists-captured-modifications-clouds)<br>
-  Royal Meteorological Society, Scottish Local Centre.
 - [**CLIVAR PROS4SORP webinar: Kristen Krumhardt (17 Dec, 2026; online):**](https://www.clivar.org/events/pros4sorp-dr-kristen-krumhardt)<br>
   An online CLIVAR Southern Ocean webinar.
 - [**RMetS: Yorkshire Local Centre Monthly Meet-up (6 Jan, 2027):**](https://www.rmets.org/event/yorkshire-local-centre-monthly-meet-12)<br>
@@ -617,8 +606,6 @@ nav_order: 6
 
 ## Upcoming training courses
 
-- [**WMO Weather Radar Calibration Training Workshop (7-11 Dec, 2026; online):**](https://wmo.int/ar/node/39231)<br>
-  A remote WMO training course on weather radar calibration, monitoring and maintenance.
 - [**ECMWF training course: Data Assimilation & Machine Learning (11-15 Jan, 2027; ECMWF, Reading):**](https://events.ecmwf.int/event/578/)<br>
   Five-day in-person course. Applications closed on 27 September 2026.
 - [**NCAS Introduction to Scientific Computing (12-29 Jan, 2027; online and NCAS Headquarters, University of Leeds):**](https://ncas.ac.uk/study-with-us/introduction-to-scientific-computing/)<br>

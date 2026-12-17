@@ -197,6 +197,30 @@ nav_order: 6
   .ev-side ul.ev-upcoming {
     grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
   }
+  /* On wide screens: upcoming AFESP events on the left, the past AFESP events archive on the right. */
+  @media (min-width: 992px) {
+    .ev-side {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      /* Content rows on the left, then a filler row that takes up any extra height of the right column. */
+      grid-template-rows: auto auto auto 1fr;
+      column-gap: 2rem;
+      align-items: start;
+    }
+    .ev-side > :not(.ev-archive) {
+      grid-column: 1;
+    }
+    .ev-side > .ev-archive {
+      grid-column: 2;
+      grid-row: 1 / -1;
+      margin-top: 0.4rem;
+      padding-left: 1.5rem;
+      border-left: 1px solid rgba(31, 157, 85, 0.3);
+    }
+    .ev-side > ul.ev-upcoming {
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    }
+  }
   /* Past AFESP events: the year blocks sit side by side too, wrapping onto a new row when there is no room. */
   .ev-side .ev-archive .ev-year-group {
     display: inline-block;

@@ -161,20 +161,6 @@ events:
     url: https://events.ecmwf.int/event/591/
 
 news:
-  - date: 2026-11-12
-    title: "AFESP PhD student Karan Ruparell presents AI flood forecasting at Anticipation Hub Community Conversation #40"
-    source: Anticipation Hub
-    summary: At the "New technology for anticipatory action" community conversation, Karan presented work with ECMWF and Google Research on localising global AI flood forecasting models for anticipatory action. The recording is on YouTube.
-    url: https://www.youtube.com/watch?v=Kjb8VPzuKTQ
-    afesp: true
-
-  - date: 2026-08-11
-    title: "AFESP PhD student Karan Ruparell on BBC Radio 5: AI river-flow models show UK droughts unlikely to ease soon"
-    source: University of Reading Expert Comment
-    summary: Karan, who builds AI river-flow forecasting models, spoke on BBC Radio 5 and in a University of Reading Expert Comment about the UK's third drought in five years, what AI river-flow models suggest about how long it will last, and its knock-on effects on wildfires, crops and heat risk.
-    url: https://www.reading.ac.uk/news/2026/Expert-Comment/Droughts-unlikely-to-ease-soon-AI-models-show-expert-comments
-    afesp: true
-
   - date: 2026-12-09
     title: High-resolution large ensemble for extreme precipitation forecasting with multiple AI weather models
     source: npj Climate and Atmospheric Science
@@ -222,29 +208,6 @@ news:
     source: ECMWF
     summary: ECMWF, MET Norway and Malawi's DCCMS are testing Forecast-in-a-Box, which lets national weather services produce AI forecasts on their own local infrastructure. The Malawi pilot uses a variant of MET Norway's Bris model tuned for Africa to improve early warnings for droughts, floods and cyclones, with more African countries and Destination Earth users to follow in 2027.
     url: https://www.ecmwf.int/en/about/media-centre/news/2026/forecast-box-piloting-portable-solution-running-ai-weather-forecasts
-
-  - date: 2026-11-16
-    title: 'AI systems are easy to pressure into giving false climate information (UNESCO-UCL report "Can We Trust AI on Climate?")'
-    source: UCL / UNESCO
-    summary: Presented at COP31, the report tested 33 large language models. The best answered established climate facts correctly 88-96% of the time, but accuracy fell by 31-35 points when users disputed correct answers, and was weaker for less widely spoken languages and for climate policy reasoning.
-    url: https://www.ucl.ac.uk/news/2026/nov/ai-systems-are-easy-pressure-giving-false-climate-information
-  - date: 2026-11-16
-    title: ECMWF wins two 2026 HPCwire awards
-    source: EurekAlert! / ECMWF
-    summary: ECMWF received "Best Use of HPC/AI in Physical Sciences" for building AI weather models with its open-source Anemoi framework on EuroHPC supercomputers, and "Best Use of HPC/AI in Response to Societal Plight" for Forecast-in-a-Box, which brings AI forecasting to countries with limited computing resources.
-    url: https://www.eurekalert.org/news-releases/1152244
-
-  - date: 2026-11-13
-    title: "COP31: New initiative targets AI and reliable climate change information"
-    source: UN News
-    summary: The Global Initiative for Information Integrity on Climate Change, led by the UN, UNESCO and Brazil, launched guidance at COP31 to help people get trustworthy climate information from AI. It asks AI companies to assess their effects on climate information and disclose their energy use and environmental footprints, and urges governments to build information integrity into their AI and climate plans.
-    url: https://news.un.org/en/story/2026/11/1168798
-
-  - date: 2026-11-12
-    title: "Exploring future forecasting: how the Met Office is supporting AI innovation"
-    source: Met Office
-    summary: The Met Office has signed a multi-year agreement with Google to assess its WeatherNext 3 AI model in experimental sandboxes, building on earlier tropical cyclone work and the FastNet model developed with The Alan Turing Institute. AI is presented as a complement to physics-based forecasting, with new techniques validated before operational use and meteorologists still interpreting the data and issuing warnings.
-    url: https://www.metoffice.gov.uk/blog/2026/exploring-future-forecasting-how-the-met-office-is-supporting-ai-innovation
 
 links:
   - title: Responsible AI Risk Register

@@ -590,8 +590,6 @@ nav_order: 6
 
 ## Upcoming talks and seminars
 
-- [**CLIVAR PROS4SORP webinar: Kristen Krumhardt (17 Dec, 2026; online):**](https://www.clivar.org/events/pros4sorp-dr-kristen-krumhardt)<br>
-  An online CLIVAR Southern Ocean webinar.
 - [**RMetS: Yorkshire Local Centre Monthly Meet-up (6 Jan, 2027):**](https://www.rmets.org/event/yorkshire-local-centre-monthly-meet-12)<br>
   Royal Meteorological Society, Yorkshire Local Centre.
 - [**RMetS: How Good is the Shipping Forecast and How Extreme is Extreme? (12 Jan, 2027):**](https://www.rmets.org/event/how-good-shipping-forecast-and-how-extreme-extreme)<br>
